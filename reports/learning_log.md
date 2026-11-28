@@ -9,3 +9,4 @@
 | 2026-11-07 | 21 | Switching: orb beat the current strategy by +0.80 USD over all tested days and also on the most recent days. |
 | 2026-11-14 | 21 | No candidate beat the current strategy clearly enough on both older and recent days; keeping it. |
 | 2026-11-21 | 25 | Switching: orb beat the current strategy by +0.27 USD over all tested days and also on the most recent days. |
+| 2026-11-28 | 29 | Switching: orb beat the current strategy by +1.02 USD over all tested days and also on the most recent days. |
