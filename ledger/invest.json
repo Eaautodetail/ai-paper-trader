@@ -2,7 +2,7 @@
  "initial_sek": 500.0,
  "fx_initial": 10.133749961853027,
  "initial_usd": 49.21672647119468,
- "cash": 49.21672647119468,
+ "cash": 45.83996905099815,
  "params": {
   "name": "trend_breakout",
   "stop_atr": 2.5,
@@ -12,18 +12,20 @@
   "trend_exit": true
  },
  "start_day": "2026-11-17",
- "last_day": "2026-11-27",
- "positions": {},
- "orders": [
-  {
-   "symbol": "AAPL",
-   "side": "buy",
+ "last_day": "2026-11-30",
+ "positions": {
+  "AAPL": {
    "qty": 0.0094,
-   "stop_dist": 23.610000610351562,
-   "day": "2026-11-27",
-   "reason": "trend_breakout signal (score 0.176)"
+   "entry": 359.2295,
+   "entry_day": "2026-11-30",
+   "stop": 335.6195121765137,
+   "high": 359.04998779296875,
+   "last": 354.0,
+   "days": 1,
+   "spread_in": 0.0017
   }
- ],
+ },
+ "orders": [],
  "trades": [],
  "equity": [
   {
@@ -57,10 +59,15 @@
   {
    "day": "2026-11-27",
    "equity": 49.2167
+  },
+  {
+   "day": "2026-11-30",
+   "equity": 49.1676
   }
  ],
  "events": [
-  "2026-11-17 Investing paper account opened with 500 SEK; rules {\"name\": \"trend_breakout\", \"stop_atr\": 2.5, \"trail_atr\": 3.5, \"take_profit\": null, \"max_hold_days\": 120, \"trend_exit\": true}"
+  "2026-11-17 Investing paper account opened with 500 SEK; rules {\"name\": \"trend_breakout\", \"stop_atr\": 2.5, \"trail_atr\": 3.5, \"take_profit\": null, \"max_hold_days\": 120, \"trend_exit\": true}",
+  "2026-11-30 BUY 0.0094 AAPL @ 359.23, stop 335.62 (trend_breakout signal (score 0.176))"
  ],
  "fx_last": 10.133749961853027
 }
