@@ -7,7 +7,7 @@
 * Readiness self-check: NOT READY - still training (0 of 8 criteria met) ([details](reports/readiness.md))
 * Next trading window: Thu 2026-12-03 15:30-17:30 Stockholm (09:30-11:30 New York)
 * Starting capital: 500.00 SEK (= 50.09 USD after a 1.25 SEK conversion fee)
-* Current equity: 47.43 USD = 487.32 SEK at USD/SEK 10.2752
+* Current equity: 47.43 USD = 490.09 SEK at USD/SEK 10.3335
 * Cash: 47.43 USD
 * Strategy in use: `{"name": "orb", "params": {"or_minutes": 5, "rvol_min": 2.0, "target_r": 2.5, "stop_atr": 2.0, "last_entry_minute": 90, "market_filter": true}}`
 * Long-term investing account: 49.17 USD = 498.25 SEK, 1 holdings ([details](reports/invest.md))
@@ -46,6 +46,7 @@
 | [2026-11-27](reports/training/2026-11-27.md) | training | completed | 47.43 | 47.43 | 0 |
 | [2026-11-30](reports/training/2026-11-30.md) | training | completed | 47.43 | 47.43 | 0 |
 | [2026-12-01](reports/training/2026-12-01.md) | training | completed | 47.43 | 47.43 | 0 |
+| [2026-12-02](reports/training/2026-12-02.md) | training | completed | 47.43 | 47.43 | 0 |
 
 Last run: Trading window for 2026-12-02 has ended; nothing to do.
 
