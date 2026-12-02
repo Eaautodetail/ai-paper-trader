@@ -48,4 +48,6 @@
 | [2026-12-01](reports/training/2026-12-01.md) | training | completed | 47.43 | 47.43 | 0 |
 | [2026-12-02](reports/training/2026-12-02.md) | training | completed | 47.43 | 47.43 | 0 |
 
+Last run: training session 2026-12-02 completed
+
 _Simulated paper trading only. No real money, no brokerage connection. Results from a few sessions are an operational test, not evidence of a profitable strategy._
