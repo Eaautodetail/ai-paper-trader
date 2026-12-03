@@ -22,7 +22,8 @@
       },
       "why": "Current momentum rules, but only buy when the whole market is up at least 0.3% (best group in the trade lessons)",
       "added": "2026-10-29",
-      "active": true
+      "active": false,
+      "retired": "retired after 20 sessions: lost -1.31 USD over 23 trades, profit factor 0.34 (< 0.8)"
     },
     {
       "id": "momentum_later_entry",
@@ -45,7 +46,8 @@
       },
       "why": "Current momentum rules, but buy 45-90 min after the open (15-30 min was the worst group)",
       "added": "2026-10-29",
-      "active": true
+      "active": false,
+      "retired": "retired after 20 sessions: lost -1.47 USD over 27 trades, profit factor 0.25 (< 0.8)"
     },
     {
       "id": "momentum_no_chasing",
@@ -109,7 +111,8 @@
       },
       "why": "Opening-range breakout that only buys while the market is above its VWAP (top of the weekly review list on 2026-10-17)",
       "added": "2026-10-29",
-      "active": true
+      "active": false,
+      "retired": "retired after 20 sessions: lost -0.53 USD over 16 trades, profit factor 0.62 (< 0.8)"
     },
     {
       "id": "big_mover_ride",
