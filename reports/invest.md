@@ -3,15 +3,17 @@
 _Simulated only. No real money, no brokerage connection._
 
 * Started 2026-11-17 with 500 SEK (= 49.22 USD)
-* Value now: 49.14 USD = 497.98 SEK (-0.15% in USD)
-* Cash: 45.84 USD; last processed day: 2026-12-01
+* Value now: 49.14 USD = 497.96 SEK (-0.16% in USD)
+* Cash: 45.84 USD; last processed day: 2026-12-02
 * Rules: `{"name": "trend_breakout", "stop_atr": 2.5, "trail_atr": 3.5, "take_profit": null, "max_hold_days": 120, "trend_exit": true}`
 
 ## Holdings
 
 | Company | Theme | Shares | Bought | Price paid | Last close | Stop | Result |
 |---|---|---|---|---|---|---|---|
-| Apple (AAPL) | Consumer tech | 0.0094 | 2026-11-30 | 359.23 | 351.19 | 335.62 | -2.2% |
+| Apple (AAPL) | Consumer tech | 0.0094 | 2026-11-30 | 359.23 | 350.95 | 335.62 | -2.3% |
+
+Orders for the next open: buy PLTR
 
 ## Closed positions
 
