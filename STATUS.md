@@ -2,7 +2,7 @@
 
 **Mode: PAPER TRADING (simulated). Real-money trading: DISABLED - there is no brokerage connection in this program.**
 
-* Updated: 2026-12-05 04:39 Stockholm time
+* Updated: 2026-12-05 11:44 Stockholm time
 * Evaluation: **TRAINING - evaluation finished (3/3), 29 training sessions since (every trading day). See reports/readiness.md**
 * Readiness self-check: NOT READY - still training (0 of 8 criteria met) ([details](reports/readiness.md))
 * Next trading window: Mon 2026-12-07 15:30-17:30 Stockholm (09:30-11:30 New York)
