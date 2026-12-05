@@ -2,7 +2,7 @@
  "initial_sek": 500.0,
  "fx_initial": 10.133749961853027,
  "initial_usd": 49.21672647119468,
- "cash": 44.167508672064436,
+ "cash": 42.73057013948997,
  "params": {
   "name": "trend_breakout",
   "stop_atr": 2.5,
@@ -12,7 +12,7 @@
   "trend_exit": true
  },
  "start_day": "2026-11-17",
- "last_day": "2026-12-03",
+ "last_day": "2026-12-04",
  "positions": {
   "AAPL": {
    "qty": 0.0094,
@@ -20,8 +20,8 @@
    "entry_day": "2026-11-30",
    "stop": 335.6195121765137,
    "high": 359.04998779296875,
-   "last": 346.8500061035156,
-   "days": 4,
+   "last": 345.8699951171875,
+   "days": 5,
    "spread_in": 0.0017
   },
   "PLTR": {
@@ -30,21 +30,22 @@
    "entry_day": "2026-12-03",
    "stop": 159.4338179473877,
    "high": 183.69500732421875,
-   "last": 181.77000427246094,
-   "days": 1,
+   "last": 177.9199981689453,
+   "days": 2,
    "spread_in": 0.0008
+  },
+  "CRWD": {
+   "qty": 0.0053,
+   "entry": 271.1205,
+   "entry_day": "2026-12-04",
+   "stop": 229.02434938049316,
+   "high": 270.9849853515625,
+   "last": 267.30999755859375,
+   "days": 1,
+   "spread_in": 0.0007
   }
  },
- "orders": [
-  {
-   "symbol": "CRWD",
-   "side": "buy",
-   "qty": 0.0053,
-   "stop_dist": 42.09612846374512,
-   "day": "2026-12-03",
-   "reason": "trend_breakout signal (score 0.499)"
-  }
- ],
+ "orders": [],
  "trades": [],
  "equity": [
   {
@@ -94,12 +95,17 @@
   {
    "day": "2026-12-03",
    "equity": 49.082
+  },
+  {
+   "day": "2026-12-04",
+   "equity": 49.0176
   }
  ],
  "events": [
   "2026-11-17 Investing paper account opened with 500 SEK; rules {\"name\": \"trend_breakout\", \"stop_atr\": 2.5, \"trail_atr\": 3.5, \"take_profit\": null, \"max_hold_days\": 120, \"trend_exit\": true}",
   "2026-11-30 BUY 0.0094 AAPL @ 359.23, stop 335.62 (trend_breakout signal (score 0.176))",
-  "2026-12-03 BUY 0.0091 PLTR @ 183.79, stop 159.43 (trend_breakout signal (score 0.185))"
+  "2026-12-03 BUY 0.0091 PLTR @ 183.79, stop 159.43 (trend_breakout signal (score 0.185))",
+  "2026-12-04 BUY 0.0053 CRWD @ 271.12, stop 229.02 (trend_breakout signal (score 0.499))"
  ],
  "fx_last": 10.133749961853027
 }

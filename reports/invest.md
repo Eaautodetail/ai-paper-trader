@@ -3,18 +3,17 @@
 _Simulated only. No real money, no brokerage connection._
 
 * Started 2026-11-17 with 500 SEK (= 49.22 USD)
-* Value now: 49.08 USD = 497.38 SEK (-0.27% in USD)
-* Cash: 44.17 USD; last processed day: 2026-12-03
+* Value now: 49.02 USD = 496.73 SEK (-0.40% in USD)
+* Cash: 42.73 USD; last processed day: 2026-12-04
 * Rules: `{"name": "trend_breakout", "stop_atr": 2.5, "trail_atr": 3.5, "take_profit": null, "max_hold_days": 120, "trend_exit": true}`
 
 ## Holdings
 
 | Company | Theme | Shares | Bought | Price paid | Last close | Stop | Result |
 |---|---|---|---|---|---|---|---|
-| Apple (AAPL) | Consumer tech | 0.0094 | 2026-11-30 | 359.23 | 346.85 | 335.62 | -3.4% |
-| Palantir (PLTR) | AI software | 0.0091 | 2026-12-03 | 183.79 | 181.77 | 159.43 | -1.1% |
-
-Orders for the next open: buy CRWD
+| Apple (AAPL) | Consumer tech | 0.0094 | 2026-11-30 | 359.23 | 345.87 | 335.62 | -3.7% |
+| Palantir (PLTR) | AI software | 0.0091 | 2026-12-03 | 183.79 | 177.92 | 159.43 | -3.2% |
+| CrowdStrike (CRWD) | Cybersecurity | 0.0053 | 2026-12-04 | 271.12 | 267.31 | 229.02 | -1.4% |
 
 ## Closed positions
 
@@ -27,4 +26,5 @@ Orders for the next open: buy CRWD
 2026-11-17 Investing paper account opened with 500 SEK; rules {"name": "trend_breakout", "stop_atr": 2.5, "trail_atr": 3.5, "take_profit": null, "max_hold_days": 120, "trend_exit": true}
 2026-11-30 BUY 0.0094 AAPL @ 359.23, stop 335.62 (trend_breakout signal (score 0.176))
 2026-12-03 BUY 0.0091 PLTR @ 183.79, stop 159.43 (trend_breakout signal (score 0.185))
+2026-12-04 BUY 0.0053 CRWD @ 271.12, stop 229.02 (trend_breakout signal (score 0.499))
 ```
