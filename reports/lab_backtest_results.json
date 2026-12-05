@@ -5,7 +5,7 @@
    "params": {}
   },
   "in_sample": {
-   "days": 14,
+   "days": 23,
    "trades": 0,
    "net_pnl_usd": 0.0,
    "return_pct": 0.0,
@@ -16,10 +16,10 @@
    "max_drawdown_pct": 0.0,
    "profit_factor": null,
    "positive_days": 0,
-   "avg_universe": 17.2
+   "avg_universe": 16.7
   },
   "out_of_sample": {
-   "days": 7,
+   "days": 11,
    "trades": 0,
    "net_pnl_usd": 0.0,
    "return_pct": 0.0,
@@ -30,7 +30,7 @@
    "max_drawdown_pct": 0.0,
    "profit_factor": null,
    "positive_days": 0,
-   "avg_universe": 17.0
+   "avg_universe": 16.6
   },
   "top_rejections": {}
  },
@@ -47,37 +47,37 @@
    }
   },
   "in_sample": {
-   "days": 14,
-   "trades": 14,
-   "net_pnl_usd": 0.1033,
-   "return_pct": 0.205,
-   "win_rate_pct": 42.9,
-   "avg_net_per_trade_usd": 0.0074,
-   "modeled_costs_usd": 0.6174,
-   "gross_before_costs_usd": 0.7206,
-   "max_drawdown_pct": -0.436,
-   "profit_factor": 1.127,
-   "positive_days": 4,
-   "avg_universe": 17.2
+   "days": 23,
+   "trades": 22,
+   "net_pnl_usd": 0.0592,
+   "return_pct": 0.123,
+   "win_rate_pct": 36.4,
+   "avg_net_per_trade_usd": 0.0027,
+   "modeled_costs_usd": 0.9169,
+   "gross_before_costs_usd": 0.9761,
+   "max_drawdown_pct": -0.921,
+   "profit_factor": 1.043,
+   "positive_days": 6,
+   "avg_universe": 16.7
   },
   "out_of_sample": {
-   "days": 7,
-   "trades": 9,
-   "net_pnl_usd": 0.0736,
-   "return_pct": 0.146,
-   "win_rate_pct": 33.3,
-   "avg_net_per_trade_usd": 0.0082,
-   "modeled_costs_usd": 0.423,
-   "gross_before_costs_usd": 0.4966,
-   "max_drawdown_pct": -0.658,
-   "profit_factor": 1.147,
+   "days": 11,
+   "trades": 8,
+   "net_pnl_usd": -0.3238,
+   "return_pct": -0.673,
+   "win_rate_pct": 37.5,
+   "avg_net_per_trade_usd": -0.0405,
+   "modeled_costs_usd": 0.3935,
+   "gross_before_costs_usd": 0.0697,
+   "max_drawdown_pct": -0.673,
+   "profit_factor": 0.398,
    "positive_days": 2,
-   "avg_universe": 17.0
+   "avg_universe": 16.6
   },
   "top_rejections": {
-   "market": 27,
-   "max open positions reached": 2,
-   "expected gain 0.091 USD is under 2x costs 0.047 USD": 2
+   "market": 51,
+   "max open positions reached": 3,
+   "expected gain 0.092 USD is under 2x costs 0.047 USD": 2
   }
  },
  {
@@ -100,37 +100,37 @@
    }
   },
   "in_sample": {
-   "days": 14,
-   "trades": 7,
-   "net_pnl_usd": 0.3786,
-   "return_pct": 0.751,
-   "win_rate_pct": 42.9,
-   "avg_net_per_trade_usd": 0.0541,
-   "modeled_costs_usd": 0.2568,
-   "gross_before_costs_usd": 0.6354,
-   "max_drawdown_pct": -0.25,
-   "profit_factor": 2.426,
-   "positive_days": 1,
-   "avg_universe": 17.2
+   "days": 23,
+   "trades": 21,
+   "net_pnl_usd": -0.1947,
+   "return_pct": -0.405,
+   "win_rate_pct": 33.3,
+   "avg_net_per_trade_usd": -0.0093,
+   "modeled_costs_usd": 0.7784,
+   "gross_before_costs_usd": 0.5836,
+   "max_drawdown_pct": -1.593,
+   "profit_factor": 0.853,
+   "positive_days": 2,
+   "avg_universe": 16.8
   },
   "out_of_sample": {
-   "days": 7,
-   "trades": 10,
-   "net_pnl_usd": -0.6025,
-   "return_pct": -1.195,
-   "win_rate_pct": 20.0,
-   "avg_net_per_trade_usd": -0.0602,
-   "modeled_costs_usd": 0.4145,
-   "gross_before_costs_usd": -0.188,
-   "max_drawdown_pct": -1.195,
-   "profit_factor": 0.191,
-   "positive_days": 0,
-   "avg_universe": 17.0
+   "days": 11,
+   "trades": 8,
+   "net_pnl_usd": -0.2882,
+   "return_pct": -0.599,
+   "win_rate_pct": 25.0,
+   "avg_net_per_trade_usd": -0.036,
+   "modeled_costs_usd": 0.3165,
+   "gross_before_costs_usd": 0.0282,
+   "max_drawdown_pct": -0.894,
+   "profit_factor": 0.464,
+   "positive_days": 2,
+   "avg_universe": 16.6
   },
   "top_rejections": {
-   "already have a position or order in this symbol": 19,
-   "max open positions reached": 6,
-   "already traded this symbol this session": 3
+   "already have a position or order in this symbol": 32,
+   "max open positions reached": 8,
+   "planned loss for 1 share exceeds the per-trade limit": 7
   }
  },
  {
@@ -152,36 +152,36 @@
    }
   },
   "in_sample": {
-   "days": 14,
-   "trades": 22,
-   "net_pnl_usd": -0.5266,
-   "return_pct": -1.044,
-   "win_rate_pct": 36.4,
-   "avg_net_per_trade_usd": -0.0239,
-   "modeled_costs_usd": 0.8987,
-   "gross_before_costs_usd": 0.3721,
-   "max_drawdown_pct": -1.273,
-   "profit_factor": 0.577,
-   "positive_days": 3,
-   "avg_universe": 17.2
+   "days": 23,
+   "trades": 36,
+   "net_pnl_usd": -1.1146,
+   "return_pct": -2.316,
+   "win_rate_pct": 36.1,
+   "avg_net_per_trade_usd": -0.031,
+   "modeled_costs_usd": 1.4381,
+   "gross_before_costs_usd": 0.3235,
+   "max_drawdown_pct": -3.31,
+   "profit_factor": 0.497,
+   "positive_days": 6,
+   "avg_universe": 16.6
   },
   "out_of_sample": {
-   "days": 7,
-   "trades": 12,
-   "net_pnl_usd": -0.8677,
-   "return_pct": -1.721,
-   "win_rate_pct": 25.0,
-   "avg_net_per_trade_usd": -0.0723,
-   "modeled_costs_usd": 0.5161,
-   "gross_before_costs_usd": -0.3516,
-   "max_drawdown_pct": -1.721,
-   "profit_factor": 0.104,
-   "positive_days": 1,
-   "avg_universe": 17.0
+   "days": 11,
+   "trades": 7,
+   "net_pnl_usd": -0.0528,
+   "return_pct": -0.11,
+   "win_rate_pct": 28.6,
+   "avg_net_per_trade_usd": -0.0075,
+   "modeled_costs_usd": 0.2734,
+   "gross_before_costs_usd": 0.2205,
+   "max_drawdown_pct": -0.388,
+   "profit_factor": 0.803,
+   "positive_days": 2,
+   "avg_universe": 16.6
   },
   "top_rejections": {
-   "already have a position or order in this symbol": 37,
-   "max open positions reached": 10
+   "already have a position or order in this symbol": 51,
+   "max open positions reached": 18
   }
  },
  {
@@ -205,35 +205,36 @@
    }
   },
   "in_sample": {
-   "days": 14,
-   "trades": 3,
-   "net_pnl_usd": 0.01,
-   "return_pct": 0.02,
-   "win_rate_pct": 33.3,
-   "avg_net_per_trade_usd": 0.0033,
-   "modeled_costs_usd": 0.1126,
-   "gross_before_costs_usd": 0.1227,
-   "max_drawdown_pct": -0.121,
-   "profit_factor": 1.131,
+   "days": 23,
+   "trades": 4,
+   "net_pnl_usd": -0.2057,
+   "return_pct": -0.427,
+   "win_rate_pct": 25.0,
+   "avg_net_per_trade_usd": -0.0514,
+   "modeled_costs_usd": 0.1463,
+   "gross_before_costs_usd": -0.0593,
+   "max_drawdown_pct": -0.606,
+   "profit_factor": 0.295,
    "positive_days": 1,
-   "avg_universe": 17.2
+   "avg_universe": 16.7
   },
   "out_of_sample": {
-   "days": 7,
-   "trades": 1,
-   "net_pnl_usd": -0.1047,
-   "return_pct": -0.208,
-   "win_rate_pct": 0.0,
-   "avg_net_per_trade_usd": -0.1047,
-   "modeled_costs_usd": 0.0351,
-   "gross_before_costs_usd": -0.0696,
-   "max_drawdown_pct": -0.208,
+   "days": 11,
+   "trades": 0,
+   "net_pnl_usd": 0.0,
+   "return_pct": 0.0,
+   "win_rate_pct": null,
+   "avg_net_per_trade_usd": null,
+   "modeled_costs_usd": 0.0,
+   "gross_before_costs_usd": 0.0,
+   "max_drawdown_pct": 0.0,
    "profit_factor": null,
    "positive_days": 0,
-   "avg_universe": 17.0
+   "avg_universe": 16.6
   },
   "top_rejections": {
-   "planned loss for 1 share exceeds the per-trade limit": 1
+   "planned loss for 1 share exceeds the per-trade limit": 3,
+   "already have a position or order in this symbol": 1
   }
  },
  {
@@ -254,37 +255,37 @@
    }
   },
   "in_sample": {
-   "days": 14,
-   "trades": 5,
-   "net_pnl_usd": -0.5517,
-   "return_pct": -1.094,
+   "days": 23,
+   "trades": 7,
+   "net_pnl_usd": -0.5998,
+   "return_pct": -1.247,
    "win_rate_pct": 0.0,
-   "avg_net_per_trade_usd": -0.1103,
-   "modeled_costs_usd": 0.2009,
-   "gross_before_costs_usd": -0.3508,
-   "max_drawdown_pct": -1.094,
+   "avg_net_per_trade_usd": -0.0857,
+   "modeled_costs_usd": 0.2624,
+   "gross_before_costs_usd": -0.3374,
+   "max_drawdown_pct": -1.247,
    "profit_factor": null,
    "positive_days": 0,
-   "avg_universe": 17.2
+   "avg_universe": 16.7
   },
   "out_of_sample": {
-   "days": 7,
-   "trades": 3,
-   "net_pnl_usd": -0.2041,
-   "return_pct": -0.405,
-   "win_rate_pct": 0.0,
-   "avg_net_per_trade_usd": -0.068,
-   "modeled_costs_usd": 0.1232,
-   "gross_before_costs_usd": -0.0809,
-   "max_drawdown_pct": -0.405,
-   "profit_factor": null,
-   "positive_days": 0,
-   "avg_universe": 17.0
+   "days": 11,
+   "trades": 4,
+   "net_pnl_usd": -0.1142,
+   "return_pct": -0.237,
+   "win_rate_pct": 25.0,
+   "avg_net_per_trade_usd": -0.0285,
+   "modeled_costs_usd": 0.1524,
+   "gross_before_costs_usd": 0.0382,
+   "max_drawdown_pct": -0.323,
+   "profit_factor": 0.267,
+   "positive_days": 1,
+   "avg_universe": 16.6
   },
   "top_rejections": {
-   "already have a position or order in this symbol": 21,
-   "expected gain 0.050 USD is under 2x costs 0.035 USD": 7,
-   "expected gain 0.060 USD is under 2x costs 0.036 USD": 7
+   "already have a position or order in this symbol": 28,
+   "expected gain 0.095 USD is under 2x costs 0.049 USD": 10,
+   "expected gain 0.072 USD is under 2x costs 0.037 USD": 9
   }
  },
  {
@@ -300,37 +301,37 @@
    }
   },
   "in_sample": {
-   "days": 14,
-   "trades": 6,
-   "net_pnl_usd": 0.2108,
-   "return_pct": 0.418,
-   "win_rate_pct": 66.7,
-   "avg_net_per_trade_usd": 0.0351,
-   "modeled_costs_usd": 0.2431,
-   "gross_before_costs_usd": 0.4539,
-   "max_drawdown_pct": -0.473,
-   "profit_factor": 1.876,
-   "positive_days": 2,
-   "avg_universe": 17.2
+   "days": 23,
+   "trades": 17,
+   "net_pnl_usd": -0.5145,
+   "return_pct": -1.069,
+   "win_rate_pct": 35.3,
+   "avg_net_per_trade_usd": -0.0303,
+   "modeled_costs_usd": 0.6229,
+   "gross_before_costs_usd": 0.1084,
+   "max_drawdown_pct": -1.069,
+   "profit_factor": 0.614,
+   "positive_days": 3,
+   "avg_universe": 16.7
   },
   "out_of_sample": {
-   "days": 7,
-   "trades": 3,
-   "net_pnl_usd": 0.1988,
-   "return_pct": 0.394,
-   "win_rate_pct": 66.7,
-   "avg_net_per_trade_usd": 0.0663,
-   "modeled_costs_usd": 0.1112,
-   "gross_before_costs_usd": 0.31,
-   "max_drawdown_pct": -0.306,
-   "profit_factor": 2.28,
+   "days": 11,
+   "trades": 8,
+   "net_pnl_usd": -0.4421,
+   "return_pct": -0.919,
+   "win_rate_pct": 37.5,
+   "avg_net_per_trade_usd": -0.0553,
+   "modeled_costs_usd": 0.334,
+   "gross_before_costs_usd": -0.1081,
+   "max_drawdown_pct": -1.337,
+   "profit_factor": 0.402,
    "positive_days": 2,
-   "avg_universe": 17.0
+   "avg_universe": 16.6
   },
   "top_rejections": {
-   "market": 53,
-   "expected gain 0.026 USD is under 2x costs 0.036 USD": 3,
-   "expected gain 0.058 USD is under 2x costs 0.058 USD": 2
+   "market": 83,
+   "already traded this symbol this session": 3,
+   "expected gain 0.039 USD is under 2x costs 0.058 USD": 3
   }
  },
  {
@@ -353,35 +354,35 @@
    }
   },
   "in_sample": {
-   "days": 14,
-   "trades": 1,
-   "net_pnl_usd": -0.0787,
-   "return_pct": -0.156,
+   "days": 23,
+   "trades": 5,
+   "net_pnl_usd": -0.4763,
+   "return_pct": -0.99,
    "win_rate_pct": 0.0,
-   "avg_net_per_trade_usd": -0.0787,
-   "modeled_costs_usd": 0.0387,
-   "gross_before_costs_usd": -0.04,
-   "max_drawdown_pct": -0.156,
+   "avg_net_per_trade_usd": -0.0953,
+   "modeled_costs_usd": 0.1801,
+   "gross_before_costs_usd": -0.2961,
+   "max_drawdown_pct": -0.99,
    "profit_factor": null,
    "positive_days": 0,
-   "avg_universe": 17.2
+   "avg_universe": 16.7
   },
   "out_of_sample": {
-   "days": 7,
+   "days": 11,
    "trades": 2,
-   "net_pnl_usd": -0.0951,
-   "return_pct": -0.189,
+   "net_pnl_usd": -0.0923,
+   "return_pct": -0.192,
    "win_rate_pct": 0.0,
-   "avg_net_per_trade_usd": -0.0476,
-   "modeled_costs_usd": 0.0702,
-   "gross_before_costs_usd": -0.0249,
-   "max_drawdown_pct": -0.189,
+   "avg_net_per_trade_usd": -0.0461,
+   "modeled_costs_usd": 0.0722,
+   "gross_before_costs_usd": -0.0201,
+   "max_drawdown_pct": -0.192,
    "profit_factor": null,
    "positive_days": 0,
-   "avg_universe": 17.0
+   "avg_universe": 16.6
   },
   "top_rejections": {
-   "planned loss for 1 share exceeds the per-trade limit": 5,
+   "planned loss for 1 share exceeds the per-trade limit": 9,
    "already have a position or order in this symbol": 1
   }
  },
@@ -404,34 +405,36 @@
    }
   },
   "in_sample": {
-   "days": 14,
-   "trades": 1,
-   "net_pnl_usd": -0.083,
-   "return_pct": -0.165,
-   "win_rate_pct": 0.0,
-   "avg_net_per_trade_usd": -0.083,
-   "modeled_costs_usd": 0.0358,
-   "gross_before_costs_usd": -0.0472,
-   "max_drawdown_pct": -0.165,
-   "profit_factor": null,
-   "positive_days": 0,
-   "avg_universe": 17.2
+   "days": 23,
+   "trades": 6,
+   "net_pnl_usd": 0.0597,
+   "return_pct": 0.124,
+   "win_rate_pct": 50.0,
+   "avg_net_per_trade_usd": 0.01,
+   "modeled_costs_usd": 0.2155,
+   "gross_before_costs_usd": 0.2752,
+   "max_drawdown_pct": -0.328,
+   "profit_factor": 1.23,
+   "positive_days": 2,
+   "avg_universe": 16.7
   },
   "out_of_sample": {
-   "days": 7,
-   "trades": 3,
-   "net_pnl_usd": -0.0144,
-   "return_pct": -0.029,
-   "win_rate_pct": 33.3,
-   "avg_net_per_trade_usd": -0.0048,
-   "modeled_costs_usd": 0.1246,
-   "gross_before_costs_usd": 0.1102,
-   "max_drawdown_pct": -0.13,
-   "profit_factor": 0.918,
+   "days": 11,
+   "trades": 4,
+   "net_pnl_usd": -0.0927,
+   "return_pct": -0.193,
+   "win_rate_pct": 25.0,
+   "avg_net_per_trade_usd": -0.0232,
+   "modeled_costs_usd": 0.1334,
+   "gross_before_costs_usd": 0.0407,
+   "max_drawdown_pct": -0.322,
+   "profit_factor": 0.452,
    "positive_days": 1,
-   "avg_universe": 17.0
+   "avg_universe": 16.6
   },
-  "top_rejections": {}
+  "top_rejections": {
+   "already have a position or order in this symbol": 9
+  }
  },
  {
   "strategy": {
@@ -454,36 +457,140 @@
    }
   },
   "in_sample": {
-   "days": 14,
-   "trades": 9,
-   "net_pnl_usd": 0.78,
-   "return_pct": 1.547,
-   "win_rate_pct": 66.7,
-   "avg_net_per_trade_usd": 0.0867,
-   "modeled_costs_usd": 0.3654,
-   "gross_before_costs_usd": 1.1453,
-   "max_drawdown_pct": -0.119,
-   "profit_factor": 3.275,
-   "positive_days": 2,
-   "avg_universe": 17.2
+   "days": 23,
+   "trades": 28,
+   "net_pnl_usd": -0.293,
+   "return_pct": -0.609,
+   "win_rate_pct": 39.3,
+   "avg_net_per_trade_usd": -0.0105,
+   "modeled_costs_usd": 1.0991,
+   "gross_before_costs_usd": 0.8061,
+   "max_drawdown_pct": -1.812,
+   "profit_factor": 0.874,
+   "positive_days": 5,
+   "avg_universe": 16.7
   },
   "out_of_sample": {
-   "days": 7,
-   "trades": 10,
-   "net_pnl_usd": -0.1521,
-   "return_pct": -0.302,
-   "win_rate_pct": 40.0,
-   "avg_net_per_trade_usd": -0.0152,
-   "modeled_costs_usd": 0.441,
-   "gross_before_costs_usd": 0.2889,
-   "max_drawdown_pct": -1.172,
-   "profit_factor": 0.834,
+   "days": 11,
+   "trades": 14,
+   "net_pnl_usd": -0.5624,
+   "return_pct": -1.169,
+   "win_rate_pct": 28.6,
+   "avg_net_per_trade_usd": -0.0402,
+   "modeled_costs_usd": 0.5518,
+   "gross_before_costs_usd": -0.0106,
+   "max_drawdown_pct": -1.988,
+   "profit_factor": 0.514,
    "positive_days": 2,
-   "avg_universe": 17.0
+   "avg_universe": 16.6
   },
   "top_rejections": {
-   "already have a position or order in this symbol": 15,
-   "already traded this symbol this session": 1
+   "already have a position or order in this symbol": 36,
+   "max open positions reached": 5,
+   "already traded this symbol this session": 2
   }
+ },
+ {
+  "strategy": {
+   "name": "rules",
+   "params": {
+    "first_minute": 15,
+    "last_entry_minute": 30,
+    "stop_atr": 2.0,
+    "trail": false,
+    "target_r": 2.0,
+    "take_profit": null,
+    "score": "rvol",
+    "min_gain": 0.01,
+    "max_gain": 0.02,
+    "rvol_min": 2.0,
+    "above_vwap": true,
+    "max_vwap_atr": 2.0,
+    "uptrend": true,
+    "min_atr_pct": 0.5,
+    "min_price": 5.0
+   }
+  },
+  "in_sample": {
+   "days": 23,
+   "trades": 1,
+   "net_pnl_usd": -0.1237,
+   "return_pct": -0.257,
+   "win_rate_pct": 0.0,
+   "avg_net_per_trade_usd": -0.1237,
+   "modeled_costs_usd": 0.0363,
+   "gross_before_costs_usd": -0.0874,
+   "max_drawdown_pct": -0.257,
+   "profit_factor": null,
+   "positive_days": 0,
+   "avg_universe": 16.7
+  },
+  "out_of_sample": {
+   "days": 11,
+   "trades": 0,
+   "net_pnl_usd": 0.0,
+   "return_pct": 0.0,
+   "win_rate_pct": null,
+   "avg_net_per_trade_usd": null,
+   "modeled_costs_usd": 0.0,
+   "gross_before_costs_usd": 0.0,
+   "max_drawdown_pct": 0.0,
+   "profit_factor": null,
+   "positive_days": 0,
+   "avg_universe": 16.6
+  },
+  "top_rejections": {}
+ },
+ {
+  "strategy": {
+   "name": "rules",
+   "params": {
+    "first_minute": 15,
+    "last_entry_minute": 45,
+    "stop_atr": 3.0,
+    "trail": true,
+    "target_r": null,
+    "take_profit": 0.03,
+    "score": "gain",
+    "min_gain": 0.01,
+    "max_gain": 0.03,
+    "rvol_min": 1.5,
+    "above_vwap": true,
+    "max_vwap_atr": 2.0,
+    "uptrend": true,
+    "min_atr_pct": 0.5,
+    "min_price": 5.0,
+    "spy_min_gain": 0.003
+   }
+  },
+  "in_sample": {
+   "days": 23,
+   "trades": 1,
+   "net_pnl_usd": -0.1689,
+   "return_pct": -0.351,
+   "win_rate_pct": 0.0,
+   "avg_net_per_trade_usd": -0.1689,
+   "modeled_costs_usd": 0.0372,
+   "gross_before_costs_usd": -0.1317,
+   "max_drawdown_pct": -0.351,
+   "profit_factor": null,
+   "positive_days": 0,
+   "avg_universe": 16.7
+  },
+  "out_of_sample": {
+   "days": 11,
+   "trades": 0,
+   "net_pnl_usd": 0.0,
+   "return_pct": 0.0,
+   "win_rate_pct": null,
+   "avg_net_per_trade_usd": null,
+   "modeled_costs_usd": 0.0,
+   "gross_before_costs_usd": 0.0,
+   "max_drawdown_pct": 0.0,
+   "profit_factor": null,
+   "positive_days": 0,
+   "avg_universe": 16.6
+  },
+  "top_rejections": {}
  }
 ]
