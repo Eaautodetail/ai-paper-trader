@@ -26,6 +26,9 @@ jobs:
     steps:
       - uses: actions/checkout@v5
         with:
+          # Latest main, not the commit from when this run was queued: a run that waited
+          # behind another must see what that run saved (else a finished session looks missed).
+          ref: main
           fetch-depth: 0
       - uses: actions/setup-python@v6
         timeout-minutes: 10
