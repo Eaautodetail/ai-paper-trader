@@ -111,31 +111,31 @@ All simulated trades so far, updated after every session.
 
 ## Current strategy replayed on all stored history
 
-Strategy `{"name": "orb", "params": {"or_minutes": 5, "rvol_min": 2.0, "target_r": 2.5, "stop_atr": 2.0, "last_entry_minute": 90, "market_filter": true}}` over 29 trading days, updated by the weekly review. Larger sample, so patterns here are more reliable than in the real trades.
+Strategy `{"name": "orb", "params": {"or_minutes": 5, "rvol_min": 2.0, "target_r": 2.5, "stop_atr": 2.0, "last_entry_minute": 90, "market_filter": true}}` over 34 trading days, updated by the weekly review. Larger sample, so patterns here are more reliable than in the real trades.
 
-* Trades: 27; winners: 40.7%; total net after costs: +0.019 USD
-* Average price move before costs: +0.54% per trade; average costs: 0.56% per trade
-* How trades ended: stop 13, target 7, window_end 7
+* Trades: 30; winners: 36.7%; total net after costs: -0.265 USD
+* Average price move before costs: +0.44% per trade; average costs: 0.58% per trade
+* How trades ended: stop 14, window_end 9, target 7
 
 **What stands out** (groups of at least 5 trades):
 
-* Minutes after the open: best when **15 to 30** (9 trades, 56% winners, avg +0.039 USD), worst when **30 to 45** (7 trades, 29% winners, avg -0.065 USD)
-* Stock's gain since the open, %: best when **1 to 2** (11 trades, 55% winners, avg +0.045 USD), worst when **0 to 1** (11 trades, 27% winners, avg -0.041 USD)
-* Volume vs normal (x): best when **2 to 3** (15 trades, 53% winners, avg +0.043 USD), worst when **3 to 5** (7 trades, 14% winners, avg -0.089 USD)
-* Price above VWAP, in ATRs: best when **1 to 2** (9 trades, 33% winners, avg +0.009 USD), worst when **3 or more** (10 trades, 40% winners, avg -0.021 USD)
-* Volatility: 1-min ATR as % of price: best when **0.5 or more** (10 trades, 50% winners, avg +0.047 USD), worst when **0.3 to 0.5** (17 trades, 35% winners, avg -0.027 USD)
-* Market (SPY) since the open, %: best when **0.3 or more** (13 trades, 46% winners, avg +0.013 USD), worst when **0 to 0.3** (11 trades, 36% winners, avg +0.005 USD)
-* Costs as % of the trade: best when **0.3 to 0.5** (8 trades, 88% winners, avg +0.136 USD), worst when **0.5 to 0.75** (18 trades, 22% winners, avg -0.052 USD)
-* Share price, USD: best when **5 to 8** (9 trades, 44% winners, avg +0.040 USD), worst when **3 to 5** (8 trades, 25% winners, avg -0.053 USD)
+* Minutes after the open: best when **15 to 30** (9 trades, 56% winners, avg +0.042 USD), worst when **30 to 45** (7 trades, 29% winners, avg -0.065 USD)
+* Stock's gain since the open, %: best when **1 to 2** (10 trades, 60% winners, avg +0.057 USD), worst when **0 to 1** (14 trades, 21% winners, avg -0.050 USD)
+* Volume vs normal (x): best when **2 to 3** (18 trades, 44% winners, avg +0.020 USD), worst when **3 to 5** (7 trades, 14% winners, avg -0.089 USD)
+* Price above VWAP, in ATRs: best when **1 to 2** (9 trades, 33% winners, avg +0.012 USD), worst when **2 to 3** (9 trades, 33% winners, avg -0.033 USD)
+* Volatility: 1-min ATR as % of price: best when **0.5 or more** (12 trades, 42% winners, avg +0.022 USD), worst when **0.3 to 0.5** (18 trades, 33% winners, avg -0.029 USD)
+* Market (SPY) since the open, %: best when **0.3 or more** (15 trades, 40% winners, avg -0.002 USD), worst when **0 to 0.3** (11 trades, 27% winners, avg -0.006 USD)
+* Costs as % of the trade: best when **0.3 to 0.5** (8 trades, 88% winners, avg +0.134 USD), worst when **0.5 to 0.75** (20 trades, 20% winners, avg -0.055 USD)
+* Share price, USD: best when **5 to 8** (9 trades, 44% winners, avg +0.043 USD), worst when **3 to 5** (9 trades, 22% winners, avg -0.059 USD)
 
 <details><summary>Minutes after the open</summary>
 
 | Group | Trades | Winners % | Avg net USD | Total net USD | Avg move before costs % |
 |---|---|---|---|---|---|
-| 0 to 15 | 3 | 33 | +0.0834 | +0.2501 | +1.75 |
-| 15 to 30 | 9 | 56 | +0.0392 | +0.3525 | +1.06 |
+| 0 to 15 | 4 | 25 | +0.0406 | +0.1623 | +1.22 |
+| 15 to 30 | 9 | 56 | +0.0423 | +0.3803 | +1.12 |
 | 30 to 45 | 7 | 29 | -0.0655 | -0.4582 | -0.34 |
-| 45 to 60 | 4 | 50 | +0.0098 | +0.0393 | +0.71 |
+| 45 to 60 | 6 | 33 | -0.0307 | -0.1843 | +0.21 |
 | 60 to 90 | 4 | 25 | -0.0412 | -0.1647 | -0.15 |
 
 </details>
@@ -144,10 +144,10 @@ Strategy `{"name": "orb", "params": {"or_minutes": 5, "rvol_min": 2.0, "target_r
 
 | Group | Trades | Winners % | Avg net USD | Total net USD | Avg move before costs % |
 |---|---|---|---|---|---|
-| 0 to 1 | 11 | 27 | -0.0409 | -0.4494 | -0.00 |
-| 1 to 2 | 11 | 55 | +0.0445 | +0.4898 | +1.10 |
-| 2 to 3 | 3 | 33 | -0.0456 | -0.1367 | -0.01 |
-| 3 to 5 | 2 | 50 | +0.0576 | +0.1153 | +1.35 |
+| 0 to 1 | 14 | 21 | -0.0498 | -0.6965 | -0.11 |
+| 1 to 2 | 10 | 60 | +0.0573 | +0.5728 | +1.30 |
+| 2 to 3 | 4 | 25 | -0.0628 | -0.2512 | -0.19 |
+| 3 to 5 | 2 | 50 | +0.0551 | +0.1103 | +1.31 |
 
 </details>
 
@@ -155,7 +155,7 @@ Strategy `{"name": "orb", "params": {"or_minutes": 5, "rvol_min": 2.0, "target_r
 
 | Group | Trades | Winners % | Avg net USD | Total net USD | Avg move before costs % |
 |---|---|---|---|---|---|
-| 2 to 3 | 15 | 53 | +0.0433 | +0.6494 | +1.10 |
+| 2 to 3 | 18 | 44 | +0.0203 | +0.3657 | +0.83 |
 | 3 to 5 | 7 | 14 | -0.0885 | -0.6197 | -0.62 |
 | 5 or more | 5 | 40 | -0.0021 | -0.0106 | +0.52 |
 
@@ -165,10 +165,10 @@ Strategy `{"name": "orb", "params": {"or_minutes": 5, "rvol_min": 2.0, "target_r
 
 | Group | Trades | Winners % | Avg net USD | Total net USD | Avg move before costs % |
 |---|---|---|---|---|---|
-| 0 to 1 | 2 | 50 | +0.0684 | +0.1368 | +1.85 |
-| 1 to 2 | 9 | 33 | +0.0087 | +0.0779 | +0.69 |
-| 2 to 3 | 6 | 50 | +0.0017 | +0.0101 | +0.53 |
-| 3 or more | 10 | 40 | -0.0206 | -0.2058 | +0.16 |
+| 0 to 1 | 2 | 50 | +0.0659 | +0.1318 | +1.81 |
+| 1 to 2 | 9 | 33 | +0.0123 | +0.1107 | +0.76 |
+| 2 to 3 | 9 | 33 | -0.0329 | -0.2964 | +0.14 |
+| 3 or more | 10 | 40 | -0.0211 | -0.2108 | +0.16 |
 
 </details>
 
@@ -176,8 +176,8 @@ Strategy `{"name": "orb", "params": {"or_minutes": 5, "rvol_min": 2.0, "target_r
 
 | Group | Trades | Winners % | Avg net USD | Total net USD | Avg move before costs % |
 |---|---|---|---|---|---|
-| 0.3 to 0.5 | 17 | 35 | -0.0265 | -0.4513 | +0.20 |
-| 0.5 or more | 10 | 50 | +0.0470 | +0.4704 | +1.13 |
+| 0.3 to 0.5 | 18 | 33 | -0.0293 | -0.5276 | +0.17 |
+| 0.5 or more | 12 | 42 | +0.0219 | +0.2630 | +0.84 |
 
 </details>
 
@@ -185,10 +185,10 @@ Strategy `{"name": "orb", "params": {"or_minutes": 5, "rvol_min": 2.0, "target_r
 
 | Group | Trades | Winners % | Avg net USD | Total net USD | Avg move before costs % |
 |---|---|---|---|---|---|
-| below -0.3 | 1 | 100 | +0.0463 | +0.0463 | +0.98 |
-| -0.3 to 0 | 2 | 0 | -0.1259 | -0.2518 | -1.13 |
-| 0 to 0.3 | 11 | 36 | +0.0052 | +0.0569 | +0.57 |
-| 0.3 or more | 13 | 46 | +0.0129 | +0.1677 | +0.75 |
+| below -0.3 | 1 | 100 | +0.0413 | +0.0413 | +0.92 |
+| -0.3 to 0 | 3 | 33 | -0.0718 | -0.2153 | -0.45 |
+| 0 to 0.3 | 11 | 27 | -0.0061 | -0.0675 | +0.45 |
+| 0.3 or more | 15 | 40 | -0.0015 | -0.0232 | +0.58 |
 
 </details>
 
@@ -196,9 +196,9 @@ Strategy `{"name": "orb", "params": {"or_minutes": 5, "rvol_min": 2.0, "target_r
 
 | Group | Trades | Winners % | Avg net USD | Total net USD | Avg move before costs % |
 |---|---|---|---|---|---|
-| 0.3 to 0.5 | 8 | 88 | +0.1356 | +1.0844 | +2.18 |
-| 0.5 to 0.75 | 18 | 22 | -0.0521 | -0.9378 | -0.12 |
-| 0.75 to 1 | 1 | 0 | -0.1276 | -0.1276 | -0.64 |
+| 0.3 to 0.5 | 8 | 88 | +0.1343 | +1.0744 | +2.16 |
+| 0.5 to 0.75 | 20 | 20 | -0.0548 | -1.0969 | -0.13 |
+| 0.75 to 1 | 2 | 0 | -0.1211 | -0.2422 | -0.69 |
 
 </details>
 
@@ -206,9 +206,9 @@ Strategy `{"name": "orb", "params": {"or_minutes": 5, "rvol_min": 2.0, "target_r
 
 | Group | Trades | Winners % | Avg net USD | Total net USD | Avg move before costs % |
 |---|---|---|---|---|---|
-| 0 to 3 | 6 | 33 | -0.0161 | -0.0965 | +0.52 |
-| 3 to 5 | 8 | 25 | -0.0533 | -0.4264 | -0.18 |
-| 5 to 8 | 9 | 44 | +0.0400 | +0.3602 | +1.03 |
-| 8 to 12 | 4 | 75 | +0.0454 | +0.1817 | +0.92 |
+| 0 to 3 | 8 | 25 | -0.0374 | -0.2989 | +0.25 |
+| 3 to 5 | 9 | 22 | -0.0589 | -0.5305 | -0.25 |
+| 5 to 8 | 9 | 44 | +0.0431 | +0.3879 | +1.09 |
+| 8 to 12 | 4 | 75 | +0.0442 | +0.1767 | +0.91 |
 
 </details>
