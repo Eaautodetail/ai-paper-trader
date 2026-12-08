@@ -6,16 +6,16 @@ Retirement rule (fixed): judged only after 20 sessions and 15 trades; retired if
 
 | Rank | Lab account | Sessions | Trades | Winners | Net after costs USD | Account SEK (incl. currency moves) | Active | Idea |
 |---|---|---|---|---|---|---|---|---|
-| 1 | early_steady_gainer | 1 | 0 | - | +0.000 | 498.75 | yes | Replay of 2 months of trades: best when the stock is up only 1-2%, volume 2-3x normal, volatile (1-min ATR 0.5%+), price 5 USD+ (lower costs) and bought 15-30 min after the open; not far above VWAP |
-| 2 | early_gainer_trail | 1 | 0 | - | +0.000 | 498.75 | yes | Same early 1-3% gainers in volatile 5 USD+ stocks, but only while the market is up 0.3%+ (best market group in the replay) and with a trailing stop to let winners run |
-| 3 | vwap_pullback_leader | 21 | 7 | 43% | -0.070 | 526.42 | yes | Instead of buying at a new high (where real losers often bought 4-5 ATR above VWAP), wait until a stock that is up 2%+ pulls back close to VWAP, with the market up, and aim for +2% |
-| 4 | momentum_no_chasing | 22 | 2 | 0% | -0.197 | 521.21 | yes | Current momentum rules, but skip stocks under 5 USD (higher costs) and stocks already far above VWAP (real losers were 4-5 ATR above) |
-| 5 | orb_market_filter | 20 | 16 | 38% | -0.527 | 517.81 | retired | Opening-range breakout that only buys while the market is above its VWAP (top of the weekly review list on 2026-10-17) |
-| 6 | big_mover_ride | 21 | 6 | 0% | -0.528 | 521.69 | yes | Costs (~0.55%) eat the small +0.36% average move, so only take the day's very strongest movers (up 5%+) in a strong market and let a wide trailing stop ride the trend for a bigger move per trade |
-| 7 | dip_buy_strong_market | 22 | 11 | 0% | -1.004 | 512.89 | yes | Different style: buy a short dip below VWAP in a stock that is still up on the day, only while the market is strong; aims for +1.5% |
-| 8 | volatile_breakout | 16 | 23 | 26% | -1.275 | 511.05 | yes | Both the real trades and the 21-day history did best on the most volatile stocks (1-min ATR at least 0.5% of price): bigger moves beat the fixed costs. Breakout of the last 15 minutes' high, only in a strong market |
-| 9 | momentum_market_up | 20 | 23 | 22% | -1.307 | 509.77 | retired | Current momentum rules, but only buy when the whole market is up at least 0.3% (best group in the trade lessons) |
-| 10 | momentum_later_entry | 20 | 27 | 19% | -1.474 | 508.04 | retired | Current momentum rules, but buy 45-90 min after the open (15-30 min was the worst group) |
+| 1 | early_steady_gainer | 2 | 0 | - | +0.000 | 500.02 | yes | Replay of 2 months of trades: best when the stock is up only 1-2%, volume 2-3x normal, volatile (1-min ATR 0.5%+), price 5 USD+ (lower costs) and bought 15-30 min after the open; not far above VWAP |
+| 2 | early_gainer_trail | 2 | 0 | - | +0.000 | 500.02 | yes | Same early 1-3% gainers in volatile 5 USD+ stocks, but only while the market is up 0.3%+ (best market group in the replay) and with a trailing stop to let winners run |
+| 3 | vwap_pullback_leader | 22 | 7 | 43% | -0.070 | 527.76 | yes | Instead of buying at a new high (where real losers often bought 4-5 ATR above VWAP), wait until a stock that is up 2%+ pulls back close to VWAP, with the market up, and aim for +2% |
+| 4 | momentum_no_chasing | 23 | 2 | 0% | -0.197 | 522.54 | yes | Current momentum rules, but skip stocks under 5 USD (higher costs) and stocks already far above VWAP (real losers were 4-5 ATR above) |
+| 5 | orb_market_filter | 20 | 16 | 38% | -0.527 | 519.13 | retired | Opening-range breakout that only buys while the market is above its VWAP (top of the weekly review list on 2026-10-17) |
+| 6 | big_mover_ride | 22 | 6 | 0% | -0.528 | 523.02 | yes | Costs (~0.55%) eat the small +0.36% average move, so only take the day's very strongest movers (up 5%+) in a strong market and let a wide trailing stop ride the trend for a bigger move per trade |
+| 7 | dip_buy_strong_market | 23 | 11 | 0% | -1.004 | 514.20 | yes | Different style: buy a short dip below VWAP in a stock that is still up on the day, only while the market is strong; aims for +1.5% |
+| 8 | volatile_breakout | 17 | 23 | 26% | -1.275 | 512.35 | yes | Both the real trades and the 21-day history did best on the most volatile stocks (1-min ATR at least 0.5% of price): bigger moves beat the fixed costs. Breakout of the last 15 minutes' high, only in a strong market |
+| 9 | momentum_market_up | 20 | 23 | 22% | -1.307 | 511.06 | retired | Current momentum rules, but only buy when the whole market is up at least 0.3% (best group in the trade lessons) |
+| 10 | momentum_later_entry | 20 | 27 | 19% | -1.474 | 509.34 | retired | Current momentum rules, but buy 45-90 min after the open (15-30 min was the worst group) |
 
 ## Retired
 
