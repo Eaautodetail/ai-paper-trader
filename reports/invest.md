@@ -3,17 +3,19 @@
 _Simulated only. No real money, no brokerage connection._
 
 * Started 2026-11-17 with 500 SEK (= 49.22 USD)
-* Value now: 48.93 USD = 495.87 SEK (-0.58% in USD)
-* Cash: 42.73 USD; last processed day: 2026-12-07
+* Value now: 49.10 USD = 497.57 SEK (-0.24% in USD)
+* Cash: 42.73 USD; last processed day: 2026-12-08
 * Rules: `{"name": "trend_breakout", "stop_atr": 2.5, "trail_atr": 3.5, "take_profit": null, "max_hold_days": 120, "trend_exit": true}`
 
 ## Holdings
 
 | Company | Theme | Shares | Bought | Price paid | Last close | Stop | Result |
 |---|---|---|---|---|---|---|---|
-| Apple (AAPL) | Consumer tech | 0.0094 | 2026-11-30 | 359.23 | 349.46 | 335.62 | -2.7% |
-| Palantir (PLTR) | AI software | 0.0091 | 2026-12-03 | 183.79 | 177.56 | 159.43 | -3.4% |
-| CrowdStrike (CRWD) | Cybersecurity | 0.0053 | 2026-12-04 | 271.12 | 245.47 | 229.02 | -9.5% |
+| Apple (AAPL) | Consumer tech | 0.0094 | 2026-11-30 | 359.23 | 354.05 | 335.62 | -1.4% |
+| Palantir (PLTR) | AI software | 0.0091 | 2026-12-03 | 183.79 | 184.42 | 159.43 | +0.3% |
+| CrowdStrike (CRWD) | Cybersecurity | 0.0053 | 2026-12-04 | 271.12 | 257.23 | 229.02 | -5.1% |
+
+Orders for the next open: buy META
 
 ## Closed positions
 
