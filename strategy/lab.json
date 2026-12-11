@@ -184,7 +184,8 @@
       },
       "why": "Both the real trades and the 21-day history did best on the most volatile stocks (1-min ATR at least 0.5% of price): bigger moves beat the fixed costs. Breakout of the last 15 minutes' high, only in a strong market",
       "added": "2026-11-07",
-      "active": true
+      "active": false,
+      "retired": "retired after 20 sessions: lost -2.18 USD over 32 trades, profit factor 0.37 (< 0.8)"
     },
     {
       "id": "early_steady_gainer",
