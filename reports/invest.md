@@ -3,18 +3,18 @@
 _Simulated only. No real money, no brokerage connection._
 
 * Started 2026-11-17 with 500 SEK (= 49.22 USD)
-* Value now: 49.02 USD = 496.77 SEK (-0.40% in USD)
-* Cash: 40.28 USD; last processed day: 2026-12-09
+* Value now: 48.78 USD = 494.34 SEK (-0.88% in USD)
+* Cash: 40.28 USD; last processed day: 2026-12-10
 * Rules: `{"name": "trend_breakout", "stop_atr": 2.5, "trail_atr": 3.5, "take_profit": null, "max_hold_days": 120, "trend_exit": true}`
 
 ## Holdings
 
 | Company | Theme | Shares | Bought | Price paid | Last close | Stop | Result |
 |---|---|---|---|---|---|---|---|
-| Apple (AAPL) | Consumer tech | 0.0094 | 2026-11-30 | 359.23 | 352.27 | 335.62 | -1.9% |
-| Palantir (PLTR) | AI software | 0.0091 | 2026-12-03 | 183.79 | 188.41 | 159.43 | +2.5% |
-| CrowdStrike (CRWD) | Cybersecurity | 0.0053 | 2026-12-04 | 271.12 | 246.37 | 229.02 | -9.1% |
-| Meta Platforms (META) | AI & social | 0.0037 | 2026-12-09 | 662.28 | 651.17 | 603.44 | -1.7% |
+| Apple (AAPL) | Consumer tech | 0.0094 | 2026-11-30 | 359.23 | 341.43 | 335.62 | -5.0% |
+| Palantir (PLTR) | AI software | 0.0091 | 2026-12-03 | 183.79 | 180.87 | 159.43 | -1.6% |
+| CrowdStrike (CRWD) | Cybersecurity | 0.0053 | 2026-12-04 | 271.12 | 234.57 | 229.02 | -13.5% |
+| Meta Platforms (META) | AI & social | 0.0037 | 2026-12-09 | 662.28 | 649.34 | 603.44 | -2.0% |
 
 ## Closed positions
 
