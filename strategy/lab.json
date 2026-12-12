@@ -239,6 +239,54 @@
           "score": "gain"
         }
       }
+    },
+    {
+      "id": "cheap_cost_gainer",
+      "added": "2026-12-12",
+      "active": true,
+      "why": "Fewer filters than last week's ideas (they made 0 trades in 5 sessions). Keeps the two strongest lessons: stocks at 5 USD+ (costs under ~0.5% did best, 88% winners in the replay) that are up 1-2%; buys 15-60 min after the open and takes +2%",
+      "spec": {
+        "name": "rules",
+        "params": {
+          "min_gain": 0.01,
+          "max_gain": 0.02,
+          "min_price": 5.0,
+          "above_vwap": true,
+          "max_vwap_atr": 2.0,
+          "stop_atr": 3.0,
+          "trail": false,
+          "target_r": null,
+          "take_profit": 0.02,
+          "first_minute": 15,
+          "last_entry_minute": 60,
+          "score": "gain"
+        }
+      }
+    },
+    {
+      "id": "early_breakout_5usd",
+      "added": "2026-12-12",
+      "active": true,
+      "why": "Breakout to a new 10-minute high by a 5 USD+ stock already up 1%+, with normal-to-high volume (2-3x was best, above 3x worst), early in the day; fixed 2R target",
+      "spec": {
+        "name": "rules",
+        "params": {
+          "min_gain": 0.01,
+          "max_gain": 0.04,
+          "rvol_min": 1.5,
+          "new_high_minutes": 10,
+          "min_price": 5.0,
+          "above_vwap": true,
+          "max_vwap_atr": 2.0,
+          "stop_atr": 2.0,
+          "trail": false,
+          "target_r": 2.0,
+          "take_profit": null,
+          "first_minute": 15,
+          "last_entry_minute": 60,
+          "score": "gain"
+        }
+      }
     }
   ]
 }
