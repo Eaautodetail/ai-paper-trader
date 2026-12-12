@@ -1,6 +1,6 @@
 {
   "note": "Companies the long-term investing paper account may buy. Descriptions are a starting point from general knowledge (2026-11-16); the weekly research run checks and updates them, adds or removes companies, and records the date and sources it used. The trading rules only use prices; this list decides WHICH companies are eligible.",
-  "updated": "2026-12-05",
+  "updated": "2026-12-12",
   "benchmark": "QQQ",
   "companies": [
     {
@@ -9,15 +9,16 @@
       "theme": "AI chips",
       "what": "Designs the graphics processors (GPUs) and networking used to train and run most AI models.",
       "potential": "AI data-centre spending is still growing fast: quarterly revenue (to 25 Oct 2026) was 115.8 billion USD, more than double a year earlier, with about 130 billion USD expected next quarter.",
-      "risks": "Leadership turmoil: CEO Jensen Huang resigned on 12 Nov 2026 and was reinstated on 23 Nov 2026; a board committee is still investigating reports that he was targeted by a foreign intelligence effort. The stock swings hard (fell 14% on 20 Nov, rose 31% on 23 Nov) and was still about 37% below its October high on 27 Nov. Also customers building their own chips and export limits (no China data-centre sales assumed).",
+      "risks": "Leadership turmoil: CEO Jensen Huang resigned on 12 Nov 2026 and was reinstated on 23 Nov 2026; a board committee is still investigating reports that he was targeted by a foreign intelligence effort. The stock swings hard (fell 14% on 20 Nov, rose 31% on 23 Nov) and was still about 37% below its October high on 27 Nov. Also customers building their own chips and export limits (no China data-centre sales assumed). In Dec 2026 it reported a weakness in its internal financial controls and ongoing investigations; the stock fell about 16% in the week to 11 Dec.",
       "active": true,
-      "researched": "2026-11-28",
+      "researched": "2026-12-12",
       "sources": [
         "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Financial-Results-for-Third-Quarter-Fiscal-2027/",
         "https://techcrunch.com/2026/11/12/nvidias-jensen-huang-resigns-chipmaker-names-cfo-colette-kress-as-interim-ceo/",
         "https://techcrunch.com/2026/11/17/nvidia-promises-that-revenue-will-keep-soaring-for-now/",
         "https://www.stocktitan.net/articles/stock-market-today-live-november-23-2026",
-        "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-major-indexes-140450439.html"
+        "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-major-indexes-140450439.html",
+        "https://stockrow.com/market-summary/2026-12-11"
       ]
     },
     {
@@ -91,9 +92,13 @@
       "name": "Broadcom",
       "theme": "AI chips & networking",
       "what": "Networking chips and custom AI chips for large cloud companies, plus infrastructure software.",
-      "potential": "Custom AI chips for Google, Meta and others.",
+      "potential": "Custom AI chips for Google, Meta and others: AI chip sales rose 245% to 22.3 billion USD in Aug-Oct 2026, and it raised its 2027 AI revenue target to 125 billion USD.",
       "risks": "Depends on a few big customers.",
-      "active": true
+      "active": true,
+      "researched": "2026-12-12",
+      "sources": [
+        "https://stockrow.com/market-summary/2026-12-11"
+      ]
     },
     {
       "symbol": "AMD",
@@ -109,12 +114,13 @@
       "name": "TSMC",
       "theme": "Chip manufacturing",
       "what": "Taiwanese company that manufactures most of the world's advanced chips, including NVIDIA's and Apple's.",
-      "potential": "Record sales: October 2026 revenue up about 60% on a year earlier.",
+      "potential": "Record sales: November 2026 revenue up 64% on a year earlier; large new factories in Arizona.",
       "risks": "Geopolitical risk around Taiwan.",
       "active": true,
-      "researched": "2026-11-21",
+      "researched": "2026-12-12",
       "sources": [
-        "https://growbeansprout.com/beansprout-ai-tracker-nov-2026"
+        "https://growbeansprout.com/beansprout-ai-tracker-nov-2026",
+        "https://stockrow.com/market-summary/2026-12-11"
       ]
     },
     {
@@ -123,13 +129,14 @@
       "theme": "AI memory chips",
       "what": "US maker of memory chips, including the high-bandwidth memory (HBM) that sits next to NVIDIA's and AMD's AI chips.",
       "potential": "AI chips need lots of memory: revenue in Jun-Aug 2026 was 54.2 billion USD, almost 5 times a year earlier, and most of its 2027 HBM supply is already agreed with customers.",
-      "risks": "Memory has always gone from boom to bust; SK hynix and Samsung are bigger in HBM and adding capacity; depends on AI spending staying high.",
+      "risks": "Memory has always gone from boom to bust; SK hynix and Samsung are bigger in HBM and adding capacity; depends on AI spending staying high. Analysts warn normal memory prices could peak within a year.",
       "active": true,
       "added": "2026-11-21",
-      "researched": "2026-11-21",
+      "researched": "2026-12-12",
       "sources": [
         "https://siliconangle.com/2026/09/30/micron-almost-quadruples-its-revenue-thanks-to-ais-insatiable-demand-for-memory-chips/",
-        "https://www.unite.ai/micron-posts-record-revenue-and-earnings-for-fiscal-2026/"
+        "https://www.unite.ai/micron-posts-record-revenue-and-earnings-for-fiscal-2026/",
+        "https://stockrow.com/market-summary/2026-12-11"
       ]
     },
     {
@@ -161,13 +168,15 @@
       "theme": "Cybersecurity",
       "what": "Cloud-based cybersecurity for companies.",
       "potential": "Security needs grow with cloud and AI: revenue in Aug-Oct 2026 grew 28% to 1.58 billion USD and it raised its outlook; it agreed to buy rival Zscaler, and security stocks jumped about 13% on 3 Dec 2026 after a US government (NSA) warning to upgrade security systems.",
-      "risks": "High valuation; the Zscaler deal pays in new shares and must still be approved (expected to close Aug 2027 to Jan 2028); the stock fell about 9-13% when the deal was announced.",
+      "risks": "High valuation; the Zscaler deal pays in new shares and must still be approved (expected to close Aug 2027 to Jan 2028); the stock fell about 9-13% when the deal was announced. Security stocks fell in early Dec 2026 on worries they are too expensive (CrowdStrike -8% on 7 Dec).",
       "active": true,
-      "researched": "2026-12-05",
+      "researched": "2026-12-12",
       "sources": [
         "https://www.sec.gov/Archives/edgar/data/0001535527/000153552726000035/crwd-20261123xex991.htm",
         "https://www.stocktitan.net/articles/stock-market-today-live-november-23-2026",
-        "https://www.ic.com/blog/wall-street-ends-mixed-as-cybersecurity-stocks-surge-4th-december-2026-ic/"
+        "https://www.ic.com/blog/wall-street-ends-mixed-as-cybersecurity-stocks-surge-4th-december-2026-ic/",
+        "https://unusualwhales.com/news/crowdstrike-stock-falls-biggest-drop-since-zscaler-deal-2026-12-07",
+        "https://unusualwhales.com/news/why-is-crowdstrike-stock-down-today-2026-12-09"
       ]
     },
     {
