@@ -6,13 +6,13 @@ The agent checks itself after every session against fixed rules decided in advan
 
 | Criterion | Now | Needed | Met |
 |---|---|---|---|
-| Paper-trading sessions | 37 | >= 60 | no |
-| Completed trades | 42 | >= 100 | no |
-| Profit after all costs, last 40 sessions | -3.07 USD | > 0 over a full 40 sessions | no |
-| Average trade is profitable with 95% confidence (last 100 trades) | lower bound -0.0940 USD per trade | lower bound > 0 | no |
+| Paper-trading sessions | 38 | >= 60 | no |
+| Completed trades | 43 | >= 100 | no |
+| Profit after all costs, last 40 sessions | -3.21 USD | > 0 over a full 40 sessions | no |
+| Average trade is profitable with 95% confidence (last 100 trades) | lower bound -0.0950 USD per trade | lower bound > 0 | no |
 | Profit factor (gains / losses, last 100 trades) | 0.16 | >= 1.3 | no |
-| Largest drop from a high (drawdown) | 6.2% | <= 10% | no |
+| Largest drop from a high (drawdown) | 6.4% | <= 10% | no |
 | Consistency: positive 20-session blocks (of the last 3) | 0 of 1 | at least 2 of 3 | no |
-| Same strategy for the whole recent record | 10 sessions | >= 40 | no |
+| Same strategy for the whole recent record | 11 sessions | >= 40 | no |
 
 Why so strict: a few good days happen by luck. These rules require months of results, enough trades to measure, profit after every cost, and the same strategy throughout.
