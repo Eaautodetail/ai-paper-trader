@@ -3,16 +3,18 @@
 _Simulated only. No real money, no brokerage connection._
 
 * Started 2026-11-17 with 500 SEK (= 49.22 USD)
-* Value now: 48.65 USD = 492.96 SEK (-1.16% in USD)
-* Cash: 44.59 USD; last processed day: 2026-12-15
+* Value now: 48.77 USD = 494.18 SEK (-0.92% in USD)
+* Cash: 44.59 USD; last processed day: 2026-12-16
 * Rules: `{"name": "trend_breakout", "stop_atr": 2.5, "trail_atr": 3.5, "take_profit": null, "max_hold_days": 120, "trend_exit": true}`
 
 ## Holdings
 
 | Company | Theme | Shares | Bought | Price paid | Last close | Stop | Result |
 |---|---|---|---|---|---|---|---|
-| Palantir (PLTR) | AI software | 0.0091 | 2026-12-03 | 183.79 | 177.96 | 159.43 | -3.2% |
-| Meta Platforms (META) | AI & social | 0.0037 | 2026-12-09 | 662.28 | 657.72 | 603.44 | -0.7% |
+| Palantir (PLTR) | AI software | 0.0091 | 2026-12-03 | 183.79 | 182.96 | 159.43 | -0.4% |
+| Meta Platforms (META) | AI & social | 0.0037 | 2026-12-09 | 662.28 | 677.91 | 603.44 | +2.4% |
+
+Orders for the next open: buy MU
 
 ## Closed positions
 
