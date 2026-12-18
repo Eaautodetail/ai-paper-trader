@@ -94,7 +94,8 @@
       },
       "why": "Different style: buy a short dip below VWAP in a stock that is still up on the day, only while the market is strong; aims for +1.5%",
       "added": "2026-10-29",
-      "active": true
+      "active": false,
+      "retired": "retired after 31 sessions: lost -0.74 USD over 15 trades, profit factor 0.28 (< 0.8)"
     },
     {
       "id": "orb_market_filter",
@@ -159,7 +160,8 @@
       },
       "why": "Instead of buying at a new high (where real losers often bought 4-5 ATR above VWAP), wait until a stock that is up 2%+ pulls back close to VWAP, with the market up, and aim for +2%",
       "added": "2026-10-31",
-      "active": true
+      "active": false,
+      "retired": "retired after 30 sessions: lost -0.80 USD over 16 trades, profit factor 0.43 (< 0.8)"
     },
     {
       "id": "volatile_breakout",
