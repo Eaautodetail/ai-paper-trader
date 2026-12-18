@@ -2,7 +2,7 @@
 
 **Mode: PAPER TRADING (simulated). Real-money trading: DISABLED - there is no brokerage connection in this program.**
 
-* Updated: 2026-12-18 02:30 Stockholm time
+* Updated: 2026-12-18 09:18 Stockholm time
 * Evaluation: **TRAINING - evaluation finished (3/3), 38 training sessions since (every trading day). See reports/readiness.md**
 * Readiness self-check: NOT READY - still training (0 of 8 criteria met) ([details](reports/readiness.md))
 * Next trading window: Fri 2026-12-18 15:30-17:30 Stockholm (09:30-11:30 New York)
@@ -10,7 +10,7 @@
 * Current equity: 46.77 USD = 495.62 SEK at USD/SEK 10.5964
 * Cash: 46.77 USD
 * Strategy in use: `{"name": "orb", "params": {"or_minutes": 5, "rvol_min": 2.0, "target_r": 2.5, "stop_atr": 2.0, "last_entry_minute": 90, "market_filter": true}}`
-* Long-term investing account: 48.77 USD = 494.18 SEK, 2 holdings ([details](reports/invest.md))
+* Long-term investing account: 49.02 USD = 496.80 SEK, 3 holdings ([details](reports/invest.md))
 * Strategy lab: 6 extra 500 SEK paper accounts testing other strategies ([leaderboard](reports/lab.md))
 * Open positions: none
 

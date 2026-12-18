@@ -3,18 +3,17 @@
 _Simulated only. No real money, no brokerage connection._
 
 * Started 2026-11-17 with 500 SEK (= 49.22 USD)
-* Value now: 48.77 USD = 494.18 SEK (-0.92% in USD)
-* Cash: 44.59 USD; last processed day: 2026-12-16
+* Value now: 49.02 USD = 496.80 SEK (-0.39% in USD)
+* Cash: 43.53 USD; last processed day: 2026-12-17
 * Rules: `{"name": "trend_breakout", "stop_atr": 2.5, "trail_atr": 3.5, "take_profit": null, "max_hold_days": 120, "trend_exit": true}`
 
 ## Holdings
 
 | Company | Theme | Shares | Bought | Price paid | Last close | Stop | Result |
 |---|---|---|---|---|---|---|---|
-| Palantir (PLTR) | AI software | 0.0091 | 2026-12-03 | 183.79 | 182.96 | 159.43 | -0.4% |
-| Meta Platforms (META) | AI & social | 0.0037 | 2026-12-09 | 662.28 | 677.91 | 603.44 | +2.4% |
-
-Orders for the next open: buy MU
+| Palantir (PLTR) | AI software | 0.0091 | 2026-12-03 | 183.79 | 194.80 | 162.52 | +6.0% |
+| Meta Platforms (META) | AI & social | 0.0037 | 2026-12-09 | 662.28 | 703.80 | 604.53 | +6.3% |
+| Micron Technology (MU) | AI memory chips | 0.0013 | 2026-12-17 | 817.06 | 859.81 | 654.28 | +5.2% |
 
 ## Closed positions
 
@@ -33,4 +32,5 @@ Orders for the next open: buy MU
 2026-12-09 BUY 0.0037 META @ 662.28, stop 603.44 (trend_breakout signal (score 0.053))
 2026-12-14 SELL 0.0094 AAPL @ 335.45 (stop), net -0.24 USD
 2026-12-14 SELL 0.0053 CRWD @ 226.19 (stop), net -0.26 USD
+2026-12-17 BUY 0.0013 MU @ 817.06, stop 654.28 (trend_breakout signal (score 0.005))
 ```

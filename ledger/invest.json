@@ -2,7 +2,7 @@
  "initial_sek": 500.0,
  "fx_initial": 10.133749961853027,
  "initial_usd": 49.21672647119468,
- "cash": 44.592166810719604,
+ "cash": 43.529990956465454,
  "params": {
   "name": "trend_breakout",
   "stop_atr": 2.5,
@@ -12,39 +12,40 @@
   "trend_exit": true
  },
  "start_day": "2026-11-17",
- "last_day": "2026-12-16",
+ "last_day": "2026-12-17",
  "positions": {
   "PLTR": {
    "qty": 0.0091,
    "entry": 183.7869,
    "entry_day": "2026-12-03",
-   "stop": 159.4338179473877,
-   "high": 188.41000366210938,
-   "last": 182.9600067138672,
-   "days": 10,
+   "stop": 162.51617736816405,
+   "high": 194.8000030517578,
+   "last": 194.8000030517578,
+   "days": 11,
    "spread_in": 0.0008
   },
   "META": {
    "qty": 0.0037,
    "entry": 662.281,
    "entry_day": "2026-12-09",
-   "stop": 603.4435009460449,
-   "high": 687.3400268554688,
-   "last": 677.9099731445312,
-   "days": 6,
+   "stop": 604.5260147094726,
+   "high": 703.7999877929688,
+   "last": 703.7999877929688,
+   "days": 7,
    "spread_in": 0.0012
+  },
+  "MU": {
+   "qty": 0.0013,
+   "entry": 817.0583,
+   "entry_day": "2026-12-17",
+   "stop": 654.2783659057617,
+   "high": 859.8099975585938,
+   "last": 859.8099975585938,
+   "days": 1,
+   "spread_in": 0.0005
   }
  },
- "orders": [
-  {
-   "symbol": "MU",
-   "side": "buy",
-   "qty": 0.0013,
-   "stop_dist": 162.7799835205078,
-   "day": "2026-12-16",
-   "reason": "trend_breakout signal (score 0.005)"
-  }
- ],
+ "orders": [],
  "trades": [
   {
    "symbol": "AAPL",
@@ -155,6 +156,10 @@
   {
    "day": "2026-12-16",
    "equity": 48.7654
+  },
+  {
+   "day": "2026-12-17",
+   "equity": 49.0245
   }
  ],
  "events": [
@@ -164,7 +169,8 @@
   "2026-12-04 BUY 0.0053 CRWD @ 271.12, stop 229.02 (trend_breakout signal (score 0.499))",
   "2026-12-09 BUY 0.0037 META @ 662.28, stop 603.44 (trend_breakout signal (score 0.053))",
   "2026-12-14 SELL 0.0094 AAPL @ 335.45 (stop), net -0.24 USD",
-  "2026-12-14 SELL 0.0053 CRWD @ 226.19 (stop), net -0.26 USD"
+  "2026-12-14 SELL 0.0053 CRWD @ 226.19 (stop), net -0.26 USD",
+  "2026-12-17 BUY 0.0013 MU @ 817.06, stop 654.28 (trend_breakout signal (score 0.005))"
  ],
  "fx_last": 10.133749961853027
 }
