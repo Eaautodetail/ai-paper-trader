@@ -3,17 +3,19 @@
 _Simulated only. No real money, no brokerage connection._
 
 * Started 2026-11-17 with 500 SEK (= 49.22 USD)
-* Value now: 49.02 USD = 496.80 SEK (-0.39% in USD)
-* Cash: 43.53 USD; last processed day: 2026-12-17
+* Value now: 49.07 USD = 497.29 SEK (-0.29% in USD)
+* Cash: 43.53 USD; last processed day: 2026-12-18
 * Rules: `{"name": "trend_breakout", "stop_atr": 2.5, "trail_atr": 3.5, "take_profit": null, "max_hold_days": 120, "trend_exit": true}`
 
 ## Holdings
 
 | Company | Theme | Shares | Bought | Price paid | Last close | Stop | Result |
 |---|---|---|---|---|---|---|---|
-| Palantir (PLTR) | AI software | 0.0091 | 2026-12-03 | 183.79 | 194.80 | 162.52 | +6.0% |
-| Meta Platforms (META) | AI & social | 0.0037 | 2026-12-09 | 662.28 | 703.80 | 604.53 | +6.3% |
-| Micron Technology (MU) | AI memory chips | 0.0013 | 2026-12-17 | 817.06 | 859.81 | 654.28 | +5.2% |
+| Palantir (PLTR) | AI software | 0.0091 | 2026-12-03 | 183.79 | 204.26 | 172.28 | +11.1% |
+| Meta Platforms (META) | AI & social | 0.0037 | 2026-12-09 | 662.28 | 712.46 | 616.98 | +7.6% |
+| Micron Technology (MU) | AI memory chips | 0.0013 | 2026-12-17 | 817.06 | 806.37 | 654.28 | -1.3% |
+
+Orders for the next open: buy AMD, buy AMZN
 
 ## Closed positions
 
