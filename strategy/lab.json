@@ -241,6 +241,47 @@
           "score": "gain"
         }
       }
+    },
+    {
+      "id": "orb_30min_range",
+      "spec": {
+        "name": "orb",
+        "params": {
+          "or_minutes": 30,
+          "rvol_min": 2.0,
+          "target_r": 1.5,
+          "stop_atr": 2.0,
+          "last_entry_minute": 90,
+          "market_filter": true
+        }
+      },
+      "why": "Opening-range breakout, but the range is the first 30 minutes instead of 5 and only strong-volume stocks: in the 2026-12-13 weekly review it was the only tested variant that moved up before costs (+0.47 USD) and was positive on the recent days (+0.12)",
+      "added": "2026-12-19",
+      "active": true
+    },
+    {
+      "id": "late_morning_trend",
+      "spec": {
+        "name": "rules",
+        "params": {
+          "min_gain": 0.01,
+          "max_gain": 0.04,
+          "rvol_min": 1.5,
+          "above_vwap": true,
+          "max_vwap_atr": 2.0,
+          "uptrend": true,
+          "stop_atr": 2.0,
+          "trail": false,
+          "target_r": 2.0,
+          "take_profit": null,
+          "first_minute": 60,
+          "last_entry_minute": 100,
+          "score": "gain"
+        }
+      },
+      "why": "Real trades bought 60-90 min after the open did best (43% winners, about break-even before costs) while 30-45 min was worst; buy a steady 1-4% gainer above VWAP but not stretched, only in that later window",
+      "added": "2026-12-19",
+      "active": true
     }
   ]
 }
