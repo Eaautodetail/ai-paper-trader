@@ -1,6 +1,6 @@
 {
   "note": "Companies the long-term investing paper account may buy. Descriptions are a starting point from general knowledge (2026-11-16); the weekly research run checks and updates them, adds or removes companies, and records the date and sources it used. The trading rules only use prices; this list decides WHICH companies are eligible.",
-  "updated": "2026-12-12",
+  "updated": "2026-12-19",
   "benchmark": "QQQ",
   "companies": [
     {
@@ -128,15 +128,16 @@
       "name": "Micron Technology",
       "theme": "AI memory chips",
       "what": "US maker of memory chips, including the high-bandwidth memory (HBM) that sits next to NVIDIA's and AMD's AI chips.",
-      "potential": "AI chips need lots of memory: revenue in Jun-Aug 2026 was 54.2 billion USD, almost 5 times a year earlier, and most of its 2027 HBM supply is already agreed with customers.",
-      "risks": "Memory has always gone from boom to bust; SK hynix and Samsung are bigger in HBM and adding capacity; depends on AI spending staying high. Analysts warn normal memory prices could peak within a year.",
+      "potential": "AI chips need lots of memory: revenue in Sep-Nov 2026 was 63.6 billion USD, about 4.7 times a year earlier (366% growth), beating forecasts, and Micron expects about 68 billion USD next quarter. Most of its 2027 HBM supply is already agreed with customers.",
+      "risks": "Memory has always gone from boom to bust; SK hynix and Samsung are bigger in HBM and adding capacity; depends on AI spending staying high. Analysts warn normal memory prices could peak within a year. Even after the strong report (2026-12-17) the shares fell 4.3% after hours and were still 31% below their June high, showing investors fear the peak.",
       "active": true,
       "added": "2026-11-21",
-      "researched": "2026-12-12",
+      "researched": "2026-12-19",
       "sources": [
         "https://siliconangle.com/2026/09/30/micron-almost-quadruples-its-revenue-thanks-to-ais-insatiable-demand-for-memory-chips/",
         "https://www.unite.ai/micron-posts-record-revenue-and-earnings-for-fiscal-2026/",
-        "https://stockrow.com/market-summary/2026-12-11"
+        "https://stockrow.com/market-summary/2026-12-11",
+        "https://stockanalysis.com/news/mu-q1-fy2027-earnings-beat/"
       ]
     },
     {
