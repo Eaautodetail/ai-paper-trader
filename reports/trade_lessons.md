@@ -6,19 +6,19 @@ What winning and losing trades had in common at the moment of buying. Analysis o
 
 All simulated trades so far, updated after every session.
 
-* Trades: 44; winners: 15.9%; total net after costs: -3.166 USD
+* Trades: 45; winners: 15.6%; total net after costs: -3.243 USD
 * Average price move before costs: -0.49% per trade; average costs: 0.63% per trade
-* How trades ended: stop 30, window_end 12, target 2
+* How trades ended: stop 30, window_end 13, target 2
 
 **What stands out** (groups of at least 5 trades):
 
-* Minutes after the open: best when **60 to 90** (7 trades, 43% winners, avg -0.039 USD), worst when **30 to 45** (10 trades, 0% winners, avg -0.101 USD)
+* Minutes after the open: best when **60 to 90** (8 trades, 38% winners, avg -0.044 USD), worst when **30 to 45** (10 trades, 0% winners, avg -0.101 USD)
 * Stock's gain since the open, %: best when **1 to 2** (8 trades, 25% winners, avg -0.056 USD), worst when **0 to 1** (9 trades, 11% winners, avg -0.076 USD)
-* Volume vs normal (x): best when **5 or more** (5 trades, 20% winners, avg -0.044 USD), worst when **3 to 5** (9 trades, 11% winners, avg -0.093 USD)
+* Volume vs normal (x): best when **5 or more** (6 trades, 17% winners, avg -0.049 USD), worst when **3 to 5** (9 trades, 11% winners, avg -0.093 USD)
 * Price above VWAP, in ATRs: best when **1 to 2** (9 trades, 22% winners, avg -0.063 USD), worst when **2 to 3** (10 trades, 10% winners, avg -0.084 USD)
-* Volatility: 1-min ATR as % of price: best when **0.3 to 0.5** (26 trades, 15% winners, avg -0.070 USD), worst when **0.5 or more** (17 trades, 18% winners, avg -0.072 USD)
+* Volatility: 1-min ATR as % of price: best when **0.3 to 0.5** (26 trades, 15% winners, avg -0.070 USD), worst when **0.5 or more** (18 trades, 17% winners, avg -0.073 USD)
 * Market (SPY) since the open, %: best when **-0.3 to 0** (5 trades, 20% winners, avg -0.034 USD), worst when **0.3 or more** (26 trades, 15% winners, avg -0.077 USD)
-* Costs as % of the trade: best when **0.3 to 0.5** (8 trades, 25% winners, avg -0.061 USD), worst when **0.5 to 0.75** (31 trades, 16% winners, avg -0.069 USD)
+* Costs as % of the trade: best when **0.3 to 0.5** (8 trades, 25% winners, avg -0.061 USD), worst when **0.5 to 0.75** (32 trades, 16% winners, avg -0.069 USD)
 * Share price, USD: best when **0 to 3** (10 trades, 40% winners, avg -0.047 USD), worst when **8 to 12** (6 trades, 0% winners, avg -0.120 USD)
 
 <details><summary>Minutes after the open</summary>
@@ -29,7 +29,7 @@ All simulated trades so far, updated after every session.
 | 15 to 30 | 9 | 11 | -0.0759 | -0.6828 | -0.79 |
 | 30 to 45 | 10 | 0 | -0.1013 | -1.0133 | -0.81 |
 | 45 to 60 | 15 | 13 | -0.0706 | -1.0583 | -0.39 |
-| 60 to 90 | 7 | 43 | -0.0395 | -0.2765 | +0.01 |
+| 60 to 90 | 8 | 38 | -0.0441 | -0.3530 | -0.05 |
 
 </details>
 
@@ -39,7 +39,7 @@ All simulated trades so far, updated after every session.
 |---|---|---|---|---|---|
 | 0 to 1 | 9 | 11 | -0.0757 | -0.6812 | -0.41 |
 | 1 to 2 | 8 | 25 | -0.0561 | -0.4484 | -0.15 |
-| 2 to 3 | 3 | 0 | -0.1114 | -0.3342 | -0.80 |
+| 2 to 3 | 4 | 0 | -0.1027 | -0.4107 | -0.71 |
 | 3 to 5 | 16 | 12 | -0.0716 | -1.1452 | -0.42 |
 | 5 or more | 8 | 25 | -0.0696 | -0.5569 | -0.96 |
 
@@ -52,7 +52,7 @@ All simulated trades so far, updated after every session.
 | 1.5 to 2 | 9 | 22 | -0.0507 | -0.4564 | -0.47 |
 | 2 to 3 | 21 | 14 | -0.0787 | -1.6530 | -0.57 |
 | 3 to 5 | 9 | 11 | -0.0930 | -0.8372 | -0.62 |
-| 5 or more | 5 | 20 | -0.0438 | -0.2192 | +0.03 |
+| 5 or more | 6 | 17 | -0.0493 | -0.2957 | -0.05 |
 
 </details>
 
@@ -63,7 +63,7 @@ All simulated trades so far, updated after every session.
 | 0 to 1 | 5 | 20 | -0.0671 | -0.3355 | -0.32 |
 | 1 to 2 | 9 | 22 | -0.0629 | -0.5663 | -0.28 |
 | 2 to 3 | 10 | 10 | -0.0841 | -0.8415 | -0.77 |
-| 3 or more | 20 | 15 | -0.0711 | -1.4226 | -0.48 |
+| 3 or more | 21 | 14 | -0.0714 | -1.4992 | -0.48 |
 
 </details>
 
@@ -73,7 +73,7 @@ All simulated trades so far, updated after every session.
 |---|---|---|---|---|---|
 | 0.2 to 0.3 | 1 | 0 | -0.1138 | -0.1138 | -0.81 |
 | 0.3 to 0.5 | 26 | 15 | -0.0701 | -1.8231 | -0.36 |
-| 0.5 or more | 17 | 18 | -0.0723 | -1.2290 | -0.66 |
+| 0.5 or more | 18 | 17 | -0.0725 | -1.3055 | -0.65 |
 
 </details>
 
@@ -82,7 +82,7 @@ All simulated trades so far, updated after every session.
 | Group | Trades | Winners % | Avg net USD | Total net USD | Avg move before costs % |
 |---|---|---|---|---|---|
 | -0.3 to 0 | 5 | 20 | -0.0339 | -0.1696 | +0.07 |
-| 0 to 0.3 | 13 | 15 | -0.0756 | -0.9831 | -0.49 |
+| 0 to 0.3 | 14 | 14 | -0.0757 | -1.0596 | -0.49 |
 | 0.3 or more | 26 | 15 | -0.0774 | -2.0132 | -0.59 |
 
 </details>
@@ -92,7 +92,7 @@ All simulated trades so far, updated after every session.
 | Group | Trades | Winners % | Avg net USD | Total net USD | Avg move before costs % |
 |---|---|---|---|---|---|
 | 0.3 to 0.5 | 8 | 25 | -0.0614 | -0.4911 | -0.17 |
-| 0.5 to 0.75 | 31 | 16 | -0.0691 | -2.1409 | -0.42 |
+| 0.5 to 0.75 | 32 | 16 | -0.0693 | -2.2175 | -0.42 |
 | 0.75 to 1 | 4 | 0 | -0.1023 | -0.4092 | -0.99 |
 | 1 or more | 1 | 0 | -0.1247 | -0.1247 | -3.29 |
 
@@ -103,7 +103,7 @@ All simulated trades so far, updated after every session.
 | Group | Trades | Winners % | Avg net USD | Total net USD | Avg move before costs % |
 |---|---|---|---|---|---|
 | 0 to 3 | 10 | 40 | -0.0474 | -0.4736 | -0.09 |
-| 3 to 5 | 15 | 7 | -0.0798 | -1.1965 | -0.56 |
+| 3 to 5 | 16 | 6 | -0.0796 | -1.2731 | -0.55 |
 | 5 to 8 | 13 | 15 | -0.0596 | -0.7748 | -0.52 |
 | 8 to 12 | 6 | 0 | -0.1202 | -0.7210 | -0.92 |
 
