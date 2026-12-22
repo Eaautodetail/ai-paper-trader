@@ -2,7 +2,7 @@
  "initial_sek": 500.0,
  "fx_initial": 10.133749961853027,
  "initial_usd": 49.21672647119468,
- "cash": 43.529990956465454,
+ "cash": 39.55383002921326,
  "params": {
   "name": "trend_breakout",
   "stop_atr": 2.5,
@@ -12,26 +12,26 @@
   "trend_exit": true
  },
  "start_day": "2026-11-17",
- "last_day": "2026-12-18",
+ "last_day": "2026-12-21",
  "positions": {
   "PLTR": {
    "qty": 0.0091,
    "entry": 183.7869,
    "entry_day": "2026-12-03",
-   "stop": 172.28416786193847,
-   "high": 204.25999450683594,
-   "last": 204.25999450683594,
-   "days": 12,
+   "stop": 175.88491439819336,
+   "high": 207.0399932861328,
+   "last": 207.0399932861328,
+   "days": 13,
    "spread_in": 0.0008
   },
   "META": {
    "qty": 0.0037,
    "entry": 662.281,
    "entry_day": "2026-12-09",
-   "stop": 616.9835403442382,
-   "high": 712.4600219726562,
-   "last": 712.4600219726562,
-   "days": 8,
+   "stop": 629.4845077514649,
+   "high": 722.489990234375,
+   "last": 722.489990234375,
+   "days": 9,
    "spread_in": 0.0012
   },
   "MU": {
@@ -40,27 +40,37 @@
    "entry_day": "2026-12-17",
    "stop": 654.2783659057617,
    "high": 859.8099975585938,
-   "last": 806.3699951171875,
-   "days": 2,
+   "last": 800.0,
+   "days": 3,
    "spread_in": 0.0005
+  },
+  "AMD": {
+   "qty": 0.0024,
+   "entry": 506.5932,
+   "entry_day": "2026-12-21",
+   "stop": 416.0281715240479,
+   "high": 506.3399963378906,
+   "last": 504.94000244140625,
+   "days": 1,
+   "spread_in": 0.0006
+  },
+  "AMZN": {
+   "qty": 0.0103,
+   "entry": 267.9939,
+   "entry_day": "2026-12-21",
+   "stop": 246.42142465209963,
+   "high": 269.6199951171875,
+   "last": 269.6199951171875,
+   "days": 1,
+   "spread_in": 0.0014
   }
  },
  "orders": [
   {
-   "symbol": "AMD",
-   "side": "buy",
-   "qty": 0.0024,
-   "stop_dist": 90.56499481201172,
-   "day": "2026-12-18",
-   "reason": "trend_breakout signal (score 0.134)"
-  },
-  {
-   "symbol": "AMZN",
-   "side": "buy",
-   "qty": 0.0103,
-   "stop_dist": 21.572490692138672,
-   "day": "2026-12-18",
-   "reason": "trend_breakout signal (score 0.059)"
+   "symbol": "MU",
+   "side": "sell",
+   "reason": "trend_broken",
+   "day": "2026-12-21"
   }
  ],
  "trades": [
@@ -181,6 +191,10 @@
   {
    "day": "2026-12-18",
    "equity": 49.0731
+  },
+  {
+   "day": "2026-12-21",
+   "equity": 49.14
   }
  ],
  "events": [
@@ -191,7 +205,9 @@
   "2026-12-09 BUY 0.0037 META @ 662.28, stop 603.44 (trend_breakout signal (score 0.053))",
   "2026-12-14 SELL 0.0094 AAPL @ 335.45 (stop), net -0.24 USD",
   "2026-12-14 SELL 0.0053 CRWD @ 226.19 (stop), net -0.26 USD",
-  "2026-12-17 BUY 0.0013 MU @ 817.06, stop 654.28 (trend_breakout signal (score 0.005))"
+  "2026-12-17 BUY 0.0013 MU @ 817.06, stop 654.28 (trend_breakout signal (score 0.005))",
+  "2026-12-21 BUY 0.0024 AMD @ 506.59, stop 416.03 (trend_breakout signal (score 0.134))",
+  "2026-12-21 BUY 0.0103 AMZN @ 267.99, stop 246.42 (trend_breakout signal (score 0.059))"
  ],
  "fx_last": 10.133749961853027
 }
