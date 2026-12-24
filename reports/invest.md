@@ -3,21 +3,18 @@
 _Simulated only. No real money, no brokerage connection._
 
 * Started 2026-11-17 with 500 SEK (= 49.22 USD)
-* Value now: 49.14 USD = 497.97 SEK (-0.16% in USD)
-* Cash: 39.55 USD; last processed day: 2026-12-21
+* Value now: 49.08 USD = 497.41 SEK (-0.27% in USD)
+* Cash: 40.52 USD; last processed day: 2026-12-23
 * Rules: `{"name": "trend_breakout", "stop_atr": 2.5, "trail_atr": 3.5, "take_profit": null, "max_hold_days": 120, "trend_exit": true}`
 
 ## Holdings
 
 | Company | Theme | Shares | Bought | Price paid | Last close | Stop | Result |
 |---|---|---|---|---|---|---|---|
-| Palantir (PLTR) | AI software | 0.0091 | 2026-12-03 | 183.79 | 207.04 | 175.88 | +12.7% |
-| Meta Platforms (META) | AI & social | 0.0037 | 2026-12-09 | 662.28 | 722.49 | 629.48 | +9.1% |
-| Micron Technology (MU) | AI memory chips | 0.0013 | 2026-12-17 | 817.06 | 800.00 | 654.28 | -2.1% |
-| AMD (AMD) | AI chips | 0.0024 | 2026-12-21 | 506.59 | 504.94 | 416.03 | -0.3% |
-| Amazon (AMZN) | Cloud & AI | 0.0103 | 2026-12-21 | 267.99 | 269.62 | 246.42 | +0.6% |
-
-Orders for the next open: sell MU
+| Palantir (PLTR) | AI software | 0.0091 | 2026-12-03 | 183.79 | 205.75 | 178.10 | +12.0% |
+| Meta Platforms (META) | AI & social | 0.0037 | 2026-12-09 | 662.28 | 732.04 | 643.98 | +10.5% |
+| AMD (AMD) | AI chips | 0.0024 | 2026-12-21 | 506.59 | 487.62 | 416.03 | -3.7% |
+| Amazon (AMZN) | Cloud & AI | 0.0103 | 2026-12-21 | 267.99 | 273.24 | 247.00 | +2.0% |
 
 ## Closed positions
 
@@ -25,6 +22,7 @@ Orders for the next open: sell MU
 |---|---|---|---|---|---|
 | AAPL | 2026-11-30 | 2026-12-14 | 10 | stop | -0.243 |
 | CRWD | 2026-12-04 | 2026-12-14 | 6 | stop | -0.258 |
+| MU | 2026-12-17 | 2026-12-22 | 3 | trend_broken | -0.097 |
 
 ## Recent events
 
@@ -39,4 +37,5 @@ Orders for the next open: sell MU
 2026-12-17 BUY 0.0013 MU @ 817.06, stop 654.28 (trend_breakout signal (score 0.005))
 2026-12-21 BUY 0.0024 AMD @ 506.59, stop 416.03 (trend_breakout signal (score 0.134))
 2026-12-21 BUY 0.0103 AMZN @ 267.99, stop 246.42 (trend_breakout signal (score 0.059))
+2026-12-22 SELL 0.0013 MU @ 757.90 (trend_broken), net -0.10 USD
 ```
