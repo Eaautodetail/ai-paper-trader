@@ -3,8 +3,8 @@
 _Simulated only. No real money, no brokerage connection._
 
 * Started 2026-11-17 with 500 SEK (= 49.22 USD)
-* Value now: 49.08 USD = 497.41 SEK (-0.27% in USD)
-* Cash: 40.52 USD; last processed day: 2026-12-23
+* Value now: 49.10 USD = 497.54 SEK (-0.24% in USD)
+* Cash: 40.52 USD; last processed day: 2026-12-24
 * Rules: `{"name": "trend_breakout", "stop_atr": 2.5, "trail_atr": 3.5, "take_profit": null, "max_hold_days": 120, "trend_exit": true}`
 
 ## Holdings
@@ -12,9 +12,9 @@ _Simulated only. No real money, no brokerage connection._
 | Company | Theme | Shares | Bought | Price paid | Last close | Stop | Result |
 |---|---|---|---|---|---|---|---|
 | Palantir (PLTR) | AI software | 0.0091 | 2026-12-03 | 183.79 | 205.75 | 178.10 | +12.0% |
-| Meta Platforms (META) | AI & social | 0.0037 | 2026-12-09 | 662.28 | 732.04 | 643.98 | +10.5% |
-| AMD (AMD) | AI chips | 0.0024 | 2026-12-21 | 506.59 | 487.62 | 416.03 | -3.7% |
-| Amazon (AMZN) | Cloud & AI | 0.0103 | 2026-12-21 | 267.99 | 273.24 | 247.00 | +2.0% |
+| Meta Platforms (META) | AI & social | 0.0037 | 2026-12-09 | 662.28 | 736.89 | 654.08 | +11.3% |
+| AMD (AMD) | AI chips | 0.0024 | 2026-12-21 | 506.59 | 481.10 | 416.03 | -5.0% |
+| Amazon (AMZN) | Cloud & AI | 0.0103 | 2026-12-21 | 267.99 | 274.21 | 250.40 | +2.3% |
 
 ## Closed positions
 
