@@ -282,40 +282,6 @@
       "why": "Real trades bought 60-90 min after the open did best (43% winners, about break-even before costs) while 30-45 min was worst; buy a steady 1-4% gainer above VWAP but not stretched, only in that later window",
       "added": "2026-12-19",
       "active": true
-    },
-    {
-      "id": "orb_60min_range",
-      "spec": {
-        "name": "orb",
-        "params": {
-          "or_minutes": 60,
-          "rvol_min": 2.0,
-          "target_r": 1.5,
-          "stop_atr": 2.0,
-          "last_entry_minute": 105,
-          "market_filter": true
-        }
-      },
-      "why": "Combines two hints: the 30-minute opening range was the best ORB variant in the history test, and real trades bought 60-90 min after the open did best. So use the first hour as the range and buy a breakout above it",
-      "added": "2026-12-26",
-      "active": true
-    },
-    {
-      "id": "orb_30min_bigger_target",
-      "spec": {
-        "name": "orb",
-        "params": {
-          "or_minutes": 30,
-          "rvol_min": 2.0,
-          "target_r": 2.5,
-          "stop_atr": 2.0,
-          "last_entry_minute": 90,
-          "market_filter": true
-        }
-      },
-      "why": "Same 30-minute range breakout as orb_30min_range, but aims for 2.5x the risk instead of 1.5x: costs (~0.55%) eat small wins, so test whether fewer but bigger wins do better",
-      "added": "2026-12-26",
-      "active": true
     }
   ]
 }

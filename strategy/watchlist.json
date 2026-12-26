@@ -1,6 +1,6 @@
 {
   "note": "Companies the long-term investing paper account may buy. Descriptions are a starting point from general knowledge (2026-11-16); the weekly research run checks and updates them, adds or removes companies, and records the date and sources it used. The trading rules only use prices; this list decides WHICH companies are eligible.",
-  "updated": "2026-12-19",
+  "updated": "2026-12-26",
   "benchmark": "QQQ",
   "companies": [
     {
@@ -55,13 +55,14 @@
       "name": "Amazon",
       "theme": "Cloud & AI",
       "what": "Online shop and AWS, the largest cloud provider; builds its own AI chips.",
-      "potential": "AWS grew 39% in Jul-Sep 2026 with a very large order backlog.",
+      "potential": "AWS grew 39% in Jul-Sep 2026 with a very large order backlog. Amazon's own chips (Trainium, Graviton, Nitro) passed a 25 billion USD yearly sales pace and still grow over 100% a year; OpenAI committed to 2 gigawatts of Trainium capacity from 2027, and Trainium4 is due in the second half of 2027.",
       "risks": "Spending about 220 billion USD on data centres in 2026, so more money goes out than comes in; thin shop margins.",
       "active": true,
-      "researched": "2026-11-21",
+      "researched": "2026-12-26",
       "sources": [
         "https://marketanalysis.com/ai-capex-tracker-november-2026/",
-        "https://www.useluminix.com/reports/industry-analysis/hyperscaler-capex-q3-2026"
+        "https://www.useluminix.com/reports/industry-analysis/hyperscaler-capex-q3-2026",
+        "https://fourweekmba.com/ai-amazon-unveils-trainium3sr-its-chips-top-a-25b-run-rate/"
       ]
     },
     {
@@ -105,9 +106,14 @@
       "name": "AMD",
       "theme": "AI chips",
       "what": "Processors for PCs and servers and AI accelerators competing with NVIDIA.",
-      "potential": "Winning a share of AI accelerator spending.",
-      "risks": "NVIDIA's lead; price competition.",
-      "active": true
+      "potential": "Data-center sales (server chips and Instinct AI accelerators) were 8.55 billion USD in Jul-Sep 2026, up 97% in a year and now 64% of all sales; AMD guided about 17 billion USD total revenue for Oct-Dec and says demand is higher than supply. Shares were up about 129% in 2026.",
+      "risks": "NVIDIA's lead; price competition; after a big 2026 rise the shares swing hard (fell about 4% on 2026-12-22); supply limits cap growth; the CEO sold shares in December (described as routine).",
+      "active": true,
+      "researched": "2026-12-26",
+      "sources": [
+        "https://247wallst.com/investing/2026/12/24/amd-ceo-lisa-su-sold-40000-shares-at-about-411-this-month-now-the-stock-trades-near-490-and-is-up-129-this-year/",
+        "https://fourweekmba.com/ai-amd-stock-falls-premarket-below-500-data-center-profit-up-2-7x/"
+      ]
     },
     {
       "symbol": "TSM",
