@@ -296,43 +296,43 @@
     }
   },
   "history": {
-    "trades": 34,
-    "win_pct": 32.4,
-    "net": -0.9588,
-    "avg_move_pct": 0.191,
-    "avg_cost_pct": 0.611,
+    "trades": 40,
+    "win_pct": 32.5,
+    "net": -1.2815,
+    "avg_move_pct": 0.142,
+    "avg_cost_pct": 0.614,
     "exits": {
-      "stop": 17,
-      "window_end": 11,
+      "stop": 19,
+      "window_end": 15,
       "target": 6
     },
     "patterns": [
-      "Minutes after the open: best when **15 to 30** (8 trades, 50% winners, avg +0.011 USD), worst when **30 to 45** (10 trades, 20% winners, avg -0.082 USD)",
-      "Stock's gain since the open, %: best when **1 to 2** (13 trades, 54% winners, avg +0.030 USD), worst when **2 to 3** (5 trades, 20% winners, avg -0.077 USD)",
-      "Volume vs normal (x): best when **2 to 3** (19 trades, 42% winners, avg -0.005 USD), worst when **3 to 5** (9 trades, 11% winners, avg -0.081 USD)",
-      "Price above VWAP, in ATRs: best when **1 to 2** (11 trades, 36% winners, avg -0.002 USD), worst when **2 to 3** (12 trades, 25% winners, avg -0.045 USD)",
-      "Volatility: 1-min ATR as % of price: best when **0.3 to 0.5** (18 trades, 39% winners, avg -0.025 USD), worst when **0.5 or more** (16 trades, 25% winners, avg -0.032 USD)",
-      "Market (SPY) since the open, %: best when **0 to 0.3** (12 trades, 25% winners, avg -0.014 USD), worst when **0.3 or more** (19 trades, 32% winners, avg -0.038 USD)",
-      "Costs as % of the trade: best when **0.3 to 0.5** (7 trades, 86% winners, avg +0.116 USD), worst when **0.5 to 0.75** (24 trades, 21% winners, avg -0.058 USD)",
-      "Share price, USD: best when **5 to 8** (9 trades, 33% winners, avg +0.002 USD), worst when **3 to 5** (9 trades, 22% winners, avg -0.066 USD)"
+      "Minutes after the open: best when **0 to 15** (5 trades, 40% winners, avg +0.033 USD), worst when **30 to 45** (10 trades, 20% winners, avg -0.082 USD)",
+      "Stock's gain since the open, %: best when **1 to 2** (14 trades, 57% winners, avg +0.030 USD), worst when **2 to 3** (6 trades, 17% winners, avg -0.077 USD)",
+      "Volume vs normal (x): best when **2 to 3** (20 trades, 40% winners, avg -0.008 USD), worst when **3 to 5** (10 trades, 10% winners, avg -0.088 USD)",
+      "Price above VWAP, in ATRs: best when **1 to 2** (13 trades, 38% winners, avg -0.005 USD), worst when **2 to 3** (13 trades, 31% winners, avg -0.040 USD)",
+      "Volatility: 1-min ATR as % of price: best when **0.3 to 0.5** (22 trades, 36% winners, avg -0.031 USD), worst when **0.5 or more** (17 trades, 24% winners, avg -0.035 USD)",
+      "Market (SPY) since the open, %: best when **0 to 0.3** (15 trades, 27% winners, avg -0.020 USD), worst when **0.3 or more** (21 trades, 33% winners, avg -0.036 USD)",
+      "Costs as % of the trade: best when **0.3 to 0.5** (8 trades, 88% winners, avg +0.102 USD), worst when **0.5 to 0.75** (29 trades, 21% winners, avg -0.059 USD)",
+      "Share price, USD: best when **8 to 12** (5 trades, 80% winners, avg +0.036 USD), worst when **3 to 5** (13 trades, 23% winners, avg -0.059 USD)"
     ],
     "tables": {
       "entry_minute": [
         {
           "group": "0 to 15",
-          "trades": 4.0,
-          "win_pct": 25.0,
-          "avg_net": 0.0406,
-          "total_net": 0.1623,
-          "avg_move_pct": 1.215
+          "trades": 5.0,
+          "win_pct": 40.0,
+          "avg_net": 0.0328,
+          "total_net": 0.164,
+          "avg_move_pct": 1.0696
         },
         {
           "group": "15 to 30",
-          "trades": 8.0,
-          "win_pct": 50.0,
-          "avg_net": 0.011,
-          "total_net": 0.0881,
-          "avg_move_pct": 0.6552
+          "trades": 9.0,
+          "win_pct": 44.4444,
+          "avg_net": 0.0045,
+          "total_net": 0.0405,
+          "avg_move_pct": 0.5824
         },
         {
           "group": "30 to 45",
@@ -344,45 +344,45 @@
         },
         {
           "group": "45 to 60",
-          "trades": 7.0,
-          "win_pct": 28.5714,
-          "avg_net": -0.0454,
-          "total_net": -0.3175,
-          "avg_move_pct": 0.0544
+          "trades": 9.0,
+          "win_pct": 33.3333,
+          "avg_net": -0.0497,
+          "total_net": -0.4472,
+          "avg_move_pct": 0.0259
         },
         {
           "group": "60 to 90",
-          "trades": 5.0,
-          "win_pct": 40.0,
-          "avg_net": -0.0153,
-          "total_net": -0.0763,
-          "avg_move_pct": 0.3428
+          "trades": 7.0,
+          "win_pct": 28.5714,
+          "avg_net": -0.0319,
+          "total_net": -0.2233,
+          "avg_move_pct": 0.0764
         }
       ],
       "gain_open_pct": [
         {
           "group": "0 to 1",
-          "trades": 11.0,
-          "win_pct": 27.2727,
-          "avg_net": -0.0401,
-          "total_net": -0.4414,
-          "avg_move_pct": 0.0904
+          "trades": 15.0,
+          "win_pct": 26.6667,
+          "avg_net": -0.0473,
+          "total_net": -0.7097,
+          "avg_move_pct": -0.0192
         },
         {
           "group": "1 to 2",
-          "trades": 13.0,
-          "win_pct": 53.8462,
-          "avg_net": 0.0301,
-          "total_net": 0.3913,
-          "avg_move_pct": 0.9294
+          "trades": 14.0,
+          "win_pct": 57.1429,
+          "avg_net": 0.0295,
+          "total_net": 0.4135,
+          "avg_move_pct": 0.9272
         },
         {
           "group": "2 to 3",
-          "trades": 5.0,
-          "win_pct": 20.0,
-          "avg_net": -0.0772,
-          "total_net": -0.3862,
-          "avg_move_pct": -0.3374
+          "trades": 6.0,
+          "win_pct": 16.6667,
+          "avg_net": -0.0771,
+          "total_net": -0.4628,
+          "avg_move_pct": -0.3571
         },
         {
           "group": "3 to 5",
@@ -404,27 +404,27 @@
       "rvol": [
         {
           "group": "2 to 3",
-          "trades": 19.0,
-          "win_pct": 42.1053,
-          "avg_net": -0.0047,
-          "total_net": -0.0887,
-          "avg_move_pct": 0.4998
+          "trades": 20.0,
+          "win_pct": 40.0,
+          "avg_net": -0.008,
+          "total_net": -0.1591,
+          "avg_move_pct": 0.4387
         },
         {
           "group": "3 to 5",
-          "trades": 9.0,
-          "win_pct": 11.1111,
-          "avg_net": -0.0807,
-          "total_net": -0.7264,
-          "avg_move_pct": -0.5241
+          "trades": 10.0,
+          "win_pct": 10.0,
+          "avg_net": -0.0878,
+          "total_net": -0.8783,
+          "avg_move_pct": -0.5763
         },
         {
           "group": "5 or more",
-          "trades": 6.0,
-          "win_pct": 33.3333,
-          "avg_net": -0.024,
-          "total_net": -0.1438,
-          "avg_move_pct": 0.2868
+          "trades": 10.0,
+          "win_pct": 40.0,
+          "avg_net": -0.0244,
+          "total_net": -0.2441,
+          "avg_move_pct": 0.2651
         }
       ],
       "vwap_dist_atr": [
@@ -438,45 +438,53 @@
         },
         {
           "group": "1 to 2",
-          "trades": 11.0,
-          "win_pct": 36.3636,
-          "avg_net": -0.0019,
-          "total_net": -0.0205,
-          "avg_move_pct": 0.5645
+          "trades": 13.0,
+          "win_pct": 38.4615,
+          "avg_net": -0.0051,
+          "total_net": -0.0664,
+          "avg_move_pct": 0.5152
         },
         {
           "group": "2 to 3",
-          "trades": 12.0,
-          "win_pct": 25.0,
-          "avg_net": -0.0448,
-          "total_net": -0.5374,
-          "avg_move_pct": -0.0572
+          "trades": 13.0,
+          "win_pct": 30.7692,
+          "avg_net": -0.0396,
+          "total_net": -0.5152,
+          "avg_move_pct": 0.0163
         },
         {
           "group": "3 or more",
-          "trades": 9.0,
-          "win_pct": 44.4444,
-          "avg_net": -0.0156,
-          "total_net": -0.1401,
-          "avg_move_pct": 0.2774
+          "trades": 12.0,
+          "win_pct": 33.3333,
+          "avg_net": -0.0366,
+          "total_net": -0.439,
+          "avg_move_pct": 0.0226
         }
       ],
       "atr_pct": [
         {
+          "group": "0.2 to 0.3",
+          "trades": 1.0,
+          "win_pct": 100.0,
+          "avg_net": 0.0017,
+          "total_net": 0.0017,
+          "avg_move_pct": 0.4878
+        },
+        {
           "group": "0.3 to 0.5",
-          "trades": 18.0,
-          "win_pct": 38.8889,
-          "avg_net": -0.0246,
-          "total_net": -0.4434,
-          "avg_move_pct": 0.2505
+          "trades": 22.0,
+          "win_pct": 36.3636,
+          "avg_net": -0.0314,
+          "total_net": -0.6911,
+          "avg_move_pct": 0.1653
         },
         {
           "group": "0.5 or more",
-          "trades": 16.0,
-          "win_pct": 25.0,
-          "avg_net": -0.0322,
-          "total_net": -0.5155,
-          "avg_move_pct": 0.1245
+          "trades": 17.0,
+          "win_pct": 23.5294,
+          "avg_net": -0.0348,
+          "total_net": -0.592,
+          "avg_move_pct": 0.0904
         }
       ],
       "spy_gain_pct": [
@@ -490,45 +498,45 @@
         },
         {
           "group": "-0.3 to 0",
-          "trades": 2.0,
-          "win_pct": 50.0,
-          "avg_net": -0.0545,
-          "total_net": -0.1091,
-          "avg_move_pct": 0.0991
+          "trades": 3.0,
+          "win_pct": 33.3333,
+          "avg_net": -0.087,
+          "total_net": -0.261,
+          "avg_move_pct": -0.2826
         },
         {
           "group": "0 to 0.3",
-          "trades": 12.0,
-          "win_pct": 25.0,
-          "avg_net": -0.0144,
-          "total_net": -0.1731,
-          "avg_move_pct": 0.3026
+          "trades": 15.0,
+          "win_pct": 26.6667,
+          "avg_net": -0.0197,
+          "total_net": -0.2956,
+          "avg_move_pct": 0.2443
         },
         {
           "group": "0.3 or more",
-          "trades": 19.0,
-          "win_pct": 31.5789,
-          "avg_net": -0.0378,
-          "total_net": -0.7179,
-          "avg_move_pct": 0.0922
+          "trades": 21.0,
+          "win_pct": 33.3333,
+          "avg_net": -0.0365,
+          "total_net": -0.7661,
+          "avg_move_pct": 0.0918
         }
       ],
       "cost_pct": [
         {
           "group": "0.3 to 0.5",
-          "trades": 7.0,
-          "win_pct": 85.7143,
-          "avg_net": 0.1164,
-          "total_net": 0.815,
-          "avg_move_pct": 1.8583
+          "trades": 8.0,
+          "win_pct": 87.5,
+          "avg_net": 0.1021,
+          "total_net": 0.8167,
+          "avg_move_pct": 1.687
         },
         {
           "group": "0.5 to 0.75",
-          "trades": 24.0,
-          "win_pct": 20.8333,
-          "avg_net": -0.0578,
-          "total_net": -1.3866,
-          "avg_move_pct": -0.1614
+          "trades": 29.0,
+          "win_pct": 20.6897,
+          "avg_net": -0.059,
+          "total_net": -1.711,
+          "avg_move_pct": -0.1793
         },
         {
           "group": "0.75 to 1",
@@ -542,19 +550,19 @@
       "price": [
         {
           "group": "0 to 3",
-          "trades": 12.0,
-          "win_pct": 25.0,
-          "avg_net": -0.0466,
-          "total_net": -0.5591,
-          "avg_move_pct": 0.1231
+          "trades": 13.0,
+          "win_pct": 23.0769,
+          "avg_net": -0.0547,
+          "total_net": -0.711,
+          "avg_move_pct": 0.0332
         },
         {
           "group": "3 to 5",
-          "trades": 9.0,
-          "win_pct": 22.2222,
-          "avg_net": -0.0661,
-          "total_net": -0.595,
-          "avg_move_pct": -0.2672
+          "trades": 13.0,
+          "win_pct": 23.0769,
+          "avg_net": -0.059,
+          "total_net": -0.7674,
+          "avg_move_pct": -0.2066
         },
         {
           "group": "5 to 8",
@@ -566,11 +574,11 @@
         },
         {
           "group": "8 to 12",
-          "trades": 4.0,
-          "win_pct": 75.0,
-          "avg_net": 0.0442,
-          "total_net": 0.1767,
-          "avg_move_pct": 0.9069
+          "trades": 5.0,
+          "win_pct": 80.0,
+          "avg_net": 0.0357,
+          "total_net": 0.1784,
+          "avg_move_pct": 0.8231
         }
       ]
     },
@@ -585,6 +593,6 @@
         "market_filter": true
       }
     },
-    "days": 40
+    "days": 44
   }
 }

@@ -13,3 +13,4 @@
 | 2026-12-05 | 34 | The current strategy is still the best tested one; keeping it. |
 | 2026-12-13 | 38 | No candidate beat the current strategy clearly enough on both older and recent days; keeping it. |
 | 2026-12-19 | 40 | No candidate beat the current strategy clearly enough on both older and recent days; keeping it. |
+| 2026-12-26 | 44 | No candidate beat the current strategy clearly enough on both older and recent days; keeping it. |
