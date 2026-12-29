@@ -2,7 +2,7 @@
 
 **Mode: PAPER TRADING (simulated). Real-money trading: DISABLED - there is no brokerage connection in this program.**
 
-* Updated: 2026-12-29 17:30 Stockholm time
+* Updated: 2026-12-29 20:51 Stockholm time
 * Evaluation: **TRAINING - evaluation finished (3/3), 45 training sessions since (every trading day). See reports/readiness.md**
 * Readiness self-check: NOT READY - still training (0 of 8 criteria met) ([details](reports/readiness.md))
 * Next trading window: Wed 2026-12-30 15:30-17:30 Stockholm (09:30-11:30 New York)
@@ -66,6 +66,6 @@
 | [2026-12-28](reports/training/2026-12-28.md) | training | completed | 46.41 | 46.23 | 2 |
 | [2026-12-29](reports/training/2026-12-29.md) | training | completed | 46.23 | 46.23 | 0 |
 
-Last run: training session 2026-12-29 completed
+Last run: training session 2026-12-29 already completed.
 
 _Simulated paper trading only. No real money, no brokerage connection. Results from a few sessions are an operational test, not evidence of a profitable strategy._
