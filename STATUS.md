@@ -2,12 +2,12 @@
 
 **Mode: PAPER TRADING (simulated). Real-money trading: DISABLED - there is no brokerage connection in this program.**
 
-* Updated: 2026-12-29 10:38 Stockholm time
-* Evaluation: **TRAINING - evaluation finished (3/3), 44 training sessions since (every trading day). See reports/readiness.md**
+* Updated: 2026-12-29 17:30 Stockholm time
+* Evaluation: **TRAINING - evaluation finished (3/3), 45 training sessions since (every trading day). See reports/readiness.md**
 * Readiness self-check: NOT READY - still training (0 of 8 criteria met) ([details](reports/readiness.md))
-* Next trading window: Tue 2026-12-29 15:30-17:30 Stockholm (09:30-11:30 New York)
+* Next trading window: Wed 2026-12-30 15:30-17:30 Stockholm (09:30-11:30 New York)
 * Starting capital: 500.00 SEK (= 50.09 USD after a 1.25 SEK conversion fee)
-* Current equity: 46.23 USD = 486.09 SEK at USD/SEK 10.5143
+* Current equity: 46.23 USD = 486.33 SEK at USD/SEK 10.5196
 * Cash: 46.23 USD
 * Strategy in use: `{"name": "orb", "params": {"or_minutes": 5, "rvol_min": 2.0, "target_r": 2.5, "stop_atr": 2.0, "last_entry_minute": 90, "market_filter": true}}`
 * Long-term investing account: 49.08 USD = 497.40 SEK, 4 holdings ([details](reports/invest.md))
@@ -64,5 +64,6 @@
 | [2026-12-23](reports/training/2026-12-23.md) | training | completed | 46.41 | 46.41 | 0 |
 | [2026-12-24](reports/training/2026-12-24.md) | training | completed | 46.41 | 46.41 | 0 |
 | [2026-12-28](reports/training/2026-12-28.md) | training | completed | 46.41 | 46.23 | 2 |
+| [2026-12-29](reports/training/2026-12-29.md) | training | completed | 46.23 | 46.23 | 0 |
 
 _Simulated paper trading only. No real money, no brokerage connection. Results from a few sessions are an operational test, not evidence of a profitable strategy._
