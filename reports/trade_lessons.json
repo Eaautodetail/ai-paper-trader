@@ -1,24 +1,24 @@
 {
   "real": {
-    "trades": 48,
-    "win_pct": 14.6,
-    "net": -3.6035,
-    "avg_move_pct": -0.53,
-    "avg_cost_pct": 0.635,
+    "trades": 49,
+    "win_pct": 14.3,
+    "net": -3.7617,
+    "avg_move_pct": -0.545,
+    "avg_cost_pct": 0.636,
     "exits": {
-      "stop": 33,
+      "stop": 34,
       "window_end": 13,
       "target": 2
     },
     "patterns": [
-      "Minutes after the open: best when **60 to 90** (8 trades, 38% winners, avg -0.044 USD), worst when **30 to 45** (12 trades, 0% winners, avg -0.099 USD)",
-      "Stock's gain since the open, %: best when **1 to 2** (8 trades, 25% winners, avg -0.056 USD), worst when **0 to 1** (10 trades, 10% winners, avg -0.086 USD)",
+      "Minutes after the open: best when **60 to 90** (8 trades, 38% winners, avg -0.044 USD), worst when **30 to 45** (13 trades, 0% winners, avg -0.104 USD)",
+      "Stock's gain since the open, %: best when **1 to 2** (9 trades, 22% winners, avg -0.067 USD), worst when **0 to 1** (10 trades, 10% winners, avg -0.086 USD)",
       "Volume vs normal (x): best when **1.5 to 2** (9 trades, 22% winners, avg -0.051 USD), worst when **3 to 5** (10 trades, 10% winners, avg -0.102 USD)",
-      "Price above VWAP, in ATRs: best when **1 to 2** (9 trades, 22% winners, avg -0.063 USD), worst when **2 to 3** (11 trades, 9% winners, avg -0.085 USD)",
-      "Volatility: 1-min ATR as % of price: best when **0.5 or more** (20 trades, 15% winners, avg -0.074 USD), worst when **0.3 to 0.5** (27 trades, 15% winners, avg -0.074 USD)",
-      "Market (SPY) since the open, %: best when **-0.3 to 0** (6 trades, 17% winners, avg -0.059 USD), worst when **0.3 or more** (26 trades, 15% winners, avg -0.077 USD)",
-      "Costs as % of the trade: best when **0.3 to 0.5** (8 trades, 25% winners, avg -0.061 USD), worst when **0.5 to 0.75** (35 trades, 14% winners, avg -0.074 USD)",
-      "Share price, USD: best when **0 to 3** (11 trades, 36% winners, avg -0.060 USD), worst when **8 to 12** (6 trades, 0% winners, avg -0.120 USD)"
+      "Price above VWAP, in ATRs: best when **0 to 1** (5 trades, 20% winners, avg -0.067 USD), worst when **2 to 3** (11 trades, 9% winners, avg -0.085 USD)",
+      "Volatility: 1-min ATR as % of price: best when **0.5 or more** (20 trades, 15% winners, avg -0.074 USD), worst when **0.3 to 0.5** (28 trades, 14% winners, avg -0.077 USD)",
+      "Market (SPY) since the open, %: best when **-0.3 to 0** (7 trades, 14% winners, avg -0.073 USD), worst when **0.3 or more** (26 trades, 15% winners, avg -0.077 USD)",
+      "Costs as % of the trade: best when **0.3 to 0.5** (8 trades, 25% winners, avg -0.061 USD), worst when **0.5 to 0.75** (36 trades, 14% winners, avg -0.076 USD)",
+      "Share price, USD: best when **5 to 8** (14 trades, 14% winners, avg -0.062 USD), worst when **8 to 12** (6 trades, 0% winners, avg -0.120 USD)"
     ],
     "tables": {
       "entry_minute": [
@@ -40,11 +40,11 @@
         },
         {
           "group": "30 to 45",
-          "trades": 12.0,
+          "trades": 13.0,
           "win_pct": 0.0,
-          "avg_net": -0.0994,
-          "total_net": -1.1924,
-          "avg_move_pct": -0.853
+          "avg_net": -0.1039,
+          "total_net": -1.3507,
+          "avg_move_pct": -0.8816
         },
         {
           "group": "45 to 60",
@@ -74,11 +74,11 @@
         },
         {
           "group": "1 to 2",
-          "trades": 8.0,
-          "win_pct": 25.0,
-          "avg_net": -0.0561,
-          "total_net": -0.4484,
-          "avg_move_pct": -0.1452
+          "trades": 9.0,
+          "win_pct": 22.2222,
+          "avg_net": -0.0674,
+          "total_net": -0.6067,
+          "avg_move_pct": -0.2652
         },
         {
           "group": "2 to 3",
@@ -132,11 +132,11 @@
         },
         {
           "group": "5 or more",
-          "trades": 7.0,
-          "win_pct": 14.2857,
-          "avg_net": -0.0553,
-          "total_net": -0.3868,
-          "avg_move_pct": -0.1916
+          "trades": 8.0,
+          "win_pct": 12.5,
+          "avg_net": -0.0681,
+          "total_net": -0.5451,
+          "avg_move_pct": -0.3207
         }
       ],
       "vwap_dist_atr": [
@@ -150,11 +150,11 @@
         },
         {
           "group": "1 to 2",
-          "trades": 9.0,
-          "win_pct": 22.2222,
-          "avg_net": -0.0629,
-          "total_net": -0.5663,
-          "avg_move_pct": -0.2824
+          "trades": 10.0,
+          "win_pct": 20.0,
+          "avg_net": -0.0725,
+          "total_net": -0.7246,
+          "avg_move_pct": -0.3766
         },
         {
           "group": "2 to 3",
@@ -184,11 +184,11 @@
         },
         {
           "group": "0.3 to 0.5",
-          "trades": 27.0,
-          "win_pct": 14.8148,
-          "avg_net": -0.0743,
-          "total_net": -2.005,
-          "avg_move_pct": -0.4001
+          "trades": 28.0,
+          "win_pct": 14.2857,
+          "avg_net": -0.0773,
+          "total_net": -2.1633,
+          "avg_move_pct": -0.4295
         },
         {
           "group": "0.5 or more",
@@ -202,11 +202,11 @@
       "spy_gain_pct": [
         {
           "group": "-0.3 to 0",
-          "trades": 6.0,
-          "win_pct": 16.6667,
-          "avg_net": -0.0586,
-          "total_net": -0.3515,
-          "avg_move_pct": -0.1714
+          "trades": 7.0,
+          "win_pct": 14.2857,
+          "avg_net": -0.0728,
+          "total_net": -0.5097,
+          "avg_move_pct": -0.3218
         },
         {
           "group": "0 to 0.3",
@@ -236,11 +236,11 @@
         },
         {
           "group": "0.5 to 0.75",
-          "trades": 35.0,
-          "win_pct": 14.2857,
-          "avg_net": -0.0737,
-          "total_net": -2.5785,
-          "avg_move_pct": -0.4823
+          "trades": 36.0,
+          "win_pct": 13.8889,
+          "avg_net": -0.076,
+          "total_net": -2.7367,
+          "avg_move_pct": -0.5029
         },
         {
           "group": "0.75 to 1",
@@ -262,11 +262,11 @@
       "price": [
         {
           "group": "0 to 3",
-          "trades": 11.0,
-          "win_pct": 36.3636,
-          "avg_net": -0.0596,
-          "total_net": -0.6555,
-          "avg_move_pct": -0.2057
+          "trades": 12.0,
+          "win_pct": 33.3333,
+          "avg_net": -0.0678,
+          "total_net": -0.8138,
+          "avg_move_pct": -0.2906
         },
         {
           "group": "3 to 5",
