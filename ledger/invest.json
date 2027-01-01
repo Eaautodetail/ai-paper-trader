@@ -2,7 +2,7 @@
  "initial_sek": 500.0,
  "fx_initial": 10.133749961853027,
  "initial_usd": 49.21672647119468,
- "cash": 40.51910118528016,
+ "cash": 38.81867639778016,
  "params": {
   "name": "trend_breakout",
   "stop_atr": 2.5,
@@ -12,7 +12,7 @@
   "trend_exit": true
  },
  "start_day": "2026-11-17",
- "last_day": "2026-12-30",
+ "last_day": "2026-12-31",
  "positions": {
   "PLTR": {
    "qty": 0.0091,
@@ -20,18 +20,18 @@
    "entry_day": "2026-12-03",
    "stop": 188.20089836120604,
    "high": 212.9199981689453,
-   "last": 212.9199981689453,
-   "days": 17,
+   "last": 210.5399932861328,
+   "days": 18,
    "spread_in": 0.0008
   },
   "META": {
    "qty": 0.0037,
    "entry": 662.281,
    "entry_day": "2026-12-09",
-   "stop": 657.9965240478516,
+   "stop": 658.6947723388672,
    "high": 736.8900146484375,
-   "last": 705.1900024414062,
-   "days": 14,
+   "last": 703.1300048828125,
+   "days": 15,
    "spread_in": 0.0012
   },
   "AMD": {
@@ -40,31 +40,32 @@
    "entry_day": "2026-12-21",
    "stop": 416.0281715240479,
    "high": 506.3399963378906,
-   "last": 473.04998779296875,
-   "days": 7,
+   "last": 466.3699951171875,
+   "days": 8,
    "spread_in": 0.0006
   },
   "AMZN": {
    "qty": 0.0103,
    "entry": 267.9939,
    "entry_day": "2026-12-21",
-   "stop": 253.71925010681153,
+   "stop": 254.00099754333496,
    "high": 274.2099914550781,
-   "last": 271.8399963378906,
-   "days": 7,
+   "last": 270.0199890136719,
+   "days": 8,
    "spread_in": 0.0014
+  },
+  "CRWD": {
+   "qty": 0.0062,
+   "entry": 274.2621,
+   "entry_day": "2026-12-31",
+   "stop": 238.6086945037842,
+   "high": 274.125,
+   "last": 269.57000732421875,
+   "days": 1,
+   "spread_in": 0.0008
   }
  },
- "orders": [
-  {
-   "symbol": "CRWD",
-   "side": "buy",
-   "qty": 0.0062,
-   "stop_dist": 35.65336799621582,
-   "day": "2026-12-30",
-   "reason": "trend_breakout signal (score 0.399)"
-  }
- ],
+ "orders": [],
  "trades": [
   {
    "symbol": "AAPL",
@@ -223,6 +224,10 @@
   {
    "day": "2026-12-30",
    "equity": 49.0011
+  },
+  {
+   "day": "2026-12-31",
+   "equity": 48.908
   }
  ],
  "events": [
@@ -236,7 +241,8 @@
   "2026-12-17 BUY 0.0013 MU @ 817.06, stop 654.28 (trend_breakout signal (score 0.005))",
   "2026-12-21 BUY 0.0024 AMD @ 506.59, stop 416.03 (trend_breakout signal (score 0.134))",
   "2026-12-21 BUY 0.0103 AMZN @ 267.99, stop 246.42 (trend_breakout signal (score 0.059))",
-  "2026-12-22 SELL 0.0013 MU @ 757.90 (trend_broken), net -0.10 USD"
+  "2026-12-22 SELL 0.0013 MU @ 757.90 (trend_broken), net -0.10 USD",
+  "2026-12-31 BUY 0.0062 CRWD @ 274.26, stop 238.61 (trend_breakout signal (score 0.399))"
  ],
  "fx_last": 10.133749961853027
 }
